@@ -1,4 +1,4 @@
-a{
+{
   "title": "Stratum sample datasets for statistics practice",
   "upload_type": "dataset",
   "description": "<p>Seven clean, documented, synthetic CSV datasets for teaching and learning statistics and data visualization: housing listings, retail orders with a store lookup table, a two-arm clinical trial, survey responses, paired regional scores and a manufacturing process log. Every column is described. Public domain (CC0).</p><p>Documentation for each file: <a href=\"https://stratumstats.com/datasets/\">https://stratumstats.com/datasets/</a>. A free 25-lesson tutorial uses these files: <a href=\"https://stratumstats.com/tutorial/\">https://stratumstats.com/tutorial/</a>.</p>",
@@ -7,7 +7,7 @@ a{
       "name": "Stratum"
     }
   ],
-  "license": "cc-zero",
+  "license": "cc0-1.0",
   "access_right": "open",
   "keywords": [
     "statistics education",
