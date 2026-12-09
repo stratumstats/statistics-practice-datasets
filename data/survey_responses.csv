@@ -1,0 +1,1601 @@
+RespondentID,Region,AgeGroup,Gender,Plan,Tenure_months,Satisfaction,WouldRecommend,PrimaryChannel,SupportTickets
+R0001,West,18-24,Nonbinary,Pro,58,Very Unsatisfied,No,Android,4
+R0002,West,35-44,Female,Basic,26,Satisfied,Yes,Web,2
+R0003,Northeast,35-44,Male,Basic,56,Satisfied,No,Android,0
+R0004,West,18-24,Nonbinary,Pro,17,Satisfied,Yes,Web,1
+R0005,Northeast,35-44,Male,Enterprise,22,Satisfied,Yes,Android,0
+R0006,West,45-54,Female,Enterprise,13,Very Satisfied,Yes,Web,1
+R0007,West,35-44,Male,Pro,44,Very Satisfied,Yes,Android,0
+R0008,West,45-54,Male,Basic,11,Satisfied,Yes,Web,1
+R0009,Midwest,55+,Male,Basic,65,Neutral,No,Desktop,0
+R0010,West,25-34,Female,Basic,25,Very Unsatisfied,No,Web,0
+R0011,West,35-44,Female,Basic,4,Satisfied,Yes,Android,1
+R0012,Northeast,18-24,Female,Enterprise,64,Unsatisfied,Yes,Android,0
+R0013,Northeast,18-24,Male,Basic,38,Neutral,Yes,iOS,0
+R0014,Northeast,35-44,Female,Pro,30,Satisfied,Yes,Desktop,0
+R0015,West,25-34,Male,Basic,48,Neutral,No,Android,1
+R0016,Northeast,55+,Female,Pro,71,Satisfied,Yes,Web,3
+R0017,West,18-24,Male,Basic,44,Unsatisfied,No,Web,0
+R0018,South,18-24,Female,Enterprise,27,Neutral,No,iOS,0
+R0019,South,25-34,Male,Basic,54,Unsatisfied,No,Android,0
+R0020,Northeast,18-24,Female,Pro,59,Very Satisfied,Yes,Web,5
+R0021,West,55+,Female,Enterprise,2,Satisfied,No,Android,0
+R0022,West,25-34,Male,Pro,29,Satisfied,Yes,Web,1
+R0023,South,18-24,Female,Enterprise,7,Satisfied,Yes,iOS,4
+R0024,Northeast,25-34,Female,Basic,8,Very Satisfied,Yes,Android,0
+R0025,Midwest,45-54,Male,Basic,39,Satisfied,No,Android,0
+R0026,Northeast,55+,Female,Basic,39,Very Unsatisfied,No,iOS,1
+R0027,South,35-44,Nonbinary,Basic,27,Neutral,Yes,Web,1
+R0028,Northeast,25-34,Female,Basic,20,Unsatisfied,Yes,Web,0
+R0029,South,25-34,Female,Basic,22,Satisfied,No,Web,0
+R0030,South,18-24,Female,Basic,19,Neutral,Yes,Desktop,2
+R0031,West,45-54,Female,Basic,60,Satisfied,No,Desktop,0
+R0032,Midwest,55+,Female,Enterprise,61,Very Satisfied,Yes,Web,3
+R0033,Northeast,25-34,Male,Basic,70,Very Satisfied,Yes,Web,2
+R0034,West,55+,Male,Enterprise,5,Very Satisfied,Yes,iOS,4
+R0035,Northeast,35-44,Female,Basic,49,Neutral,Yes,Web,0
+R0036,Northeast,45-54,Female,Basic,32,Unsatisfied,No,iOS,1
+R0037,Midwest,35-44,Female,Pro,69,Satisfied,Yes,Web,0
+R0038,West,25-34,Male,Enterprise,7,Satisfied,No,iOS,0
+R0039,West,35-44,Female,Enterprise,30,Very Satisfied,No,Web,2
+R0040,West,35-44,Female,Pro,9,Satisfied,Yes,Web,2
+R0041,Northeast,18-24,Male,Basic,12,Unsatisfied,Yes,Android,0
+R0042,West,35-44,Female,Pro,45,Unsatisfied,No,Desktop,3
+R0043,Northeast,18-24,Male,Enterprise,3,Very Satisfied,Yes,iOS,0
+R0044,South,35-44,Male,Basic,16,Unsatisfied,No,iOS,0
+R0045,Midwest,55+,Female,Enterprise,37,Satisfied,Yes,Web,4
+R0046,Northeast,45-54,Female,Basic,21,Very Unsatisfied,No,iOS,3
+R0047,West,25-34,Male,Pro,12,Neutral,Yes,iOS,2
+R0048,West,35-44,Female,Basic,30,Very Satisfied,Yes,Android,3
+R0049,Northeast,45-54,Male,Basic,64,Satisfied,No,Android,0
+R0050,Midwest,55+,Female,Basic,53,Satisfied,No,Web,1
+R0051,Northeast,35-44,Male,Enterprise,43,Satisfied,Yes,iOS,4
+R0052,South,45-54,Male,Enterprise,43,Satisfied,No,Web,3
+R0053,Midwest,18-24,Male,Basic,6,Unsatisfied,No,iOS,1
+R0054,Midwest,25-34,Male,Basic,3,Neutral,Yes,Web,0
+R0055,West,45-54,Male,Enterprise,29,Satisfied,Yes,Web,1
+R0056,Midwest,18-24,Female,Basic,60,Satisfied,Yes,Web,3
+R0057,West,55+,Female,Pro,45,Neutral,No,Desktop,1
+R0058,West,18-24,Female,Enterprise,59,Satisfied,Yes,Web,0
+R0059,South,25-34,Female,Basic,49,Satisfied,Yes,iOS,5
+R0060,West,45-54,Nonbinary,Enterprise,22,Very Satisfied,No,Desktop,1
+R0061,South,25-34,Male,Pro,17,Very Unsatisfied,No,Web,1
+R0062,South,55+,Female,Basic,15,Neutral,Yes,iOS,0
+R0063,South,35-44,Male,Enterprise,37,Very Satisfied,Yes,Web,0
+R0064,South,18-24,Male,Basic,30,Satisfied,No,Web,0
+R0065,Midwest,18-24,Female,Enterprise,36,Very Satisfied,Yes,Web,5
+R0066,South,25-34,Male,Basic,66,Satisfied,No,iOS,3
+R0067,Northeast,25-34,Female,Pro,20,Satisfied,Yes,Web,2
+R0068,Northeast,25-34,Nonbinary,Pro,12,Satisfied,Yes,Web,0
+R0069,Midwest,35-44,Female,Pro,43,Neutral,Yes,Web,1
+R0070,West,25-34,Female,Enterprise,52,Satisfied,No,Web,3
+R0071,Northeast,25-34,Male,Basic,40,Neutral,Yes,iOS,3
+R0072,Midwest,55+,Male,Enterprise,27,Satisfied,Yes,Android,0
+R0073,West,55+,Female,Basic,68,Neutral,No,iOS,2
+R0074,Northeast,25-34,Male,Pro,70,Satisfied,Yes,iOS,0
+R0075,Northeast,55+,Male,Basic,66,Unsatisfied,No,Desktop,3
+R0076,West,55+,Male,Basic,19,Very Unsatisfied,No,Web,0
+R0077,West,55+,Female,Basic,55,Very Satisfied,Yes,Desktop,4
+R0078,South,18-24,Male,Pro,15,Very Satisfied,Yes,Web,1
+R0079,Northeast,45-54,Male,Pro,22,Very Satisfied,Yes,Web,0
+R0080,Northeast,35-44,Male,Enterprise,10,Satisfied,No,Web,1
+R0081,South,45-54,Male,Pro,25,Satisfied,Yes,Web,1
+R0082,Northeast,45-54,Female,Enterprise,1,Satisfied,Yes,Desktop,0
+R0083,Northeast,35-44,Female,Basic,63,Very Unsatisfied,No,iOS,1
+R0084,Northeast,18-24,Male,Basic,49,Satisfied,Yes,Web,0
+R0085,Northeast,45-54,Male,Pro,38,Very Unsatisfied,No,iOS,1
+R0086,Northeast,55+,Female,Enterprise,68,Very Satisfied,Yes,iOS,0
+R0087,Midwest,45-54,Male,Enterprise,48,Satisfied,Yes,Desktop,0
+R0088,Midwest,18-24,Female,Basic,4,Satisfied,Yes,Web,1
+R0089,Northeast,18-24,Male,Basic,62,Unsatisfied,Yes,Web,1
+R0090,West,55+,Nonbinary,Basic,42,Very Satisfied,Yes,Web,0
+R0091,South,25-34,Female,Basic,8,Unsatisfied,No,Web,0
+R0092,West,45-54,Female,Basic,64,Neutral,Yes,Web,1
+R0093,West,25-34,Male,Pro,15,Unsatisfied,Yes,Web,0
+R0094,Northeast,18-24,Female,Enterprise,72,Very Satisfied,Yes,Web,1
+R0095,West,18-24,Male,Enterprise,11,Neutral,No,Android,0
+R0096,West,45-54,Female,Enterprise,23,Satisfied,Yes,iOS,0
+R0097,Northeast,45-54,Nonbinary,Enterprise,1,Satisfied,Yes,Web,2
+R0098,South,25-34,Male,Enterprise,40,Very Satisfied,No,Web,2
+R0099,Midwest,35-44,Female,Basic,49,Very Satisfied,Yes,Desktop,2
+R0100,West,25-34,Female,Pro,27,Neutral,Yes,Web,4
+R0101,West,18-24,Male,Basic,25,Very Unsatisfied,No,Desktop,4
+R0102,South,18-24,Male,Enterprise,42,Very Unsatisfied,Yes,Web,1
+R0103,West,45-54,Female,Enterprise,47,Satisfied,Yes,Desktop,4
+R0104,Midwest,55+,Female,Basic,11,Very Satisfied,Yes,Android,5
+R0105,West,35-44,Female,Enterprise,57,Satisfied,Yes,Web,5
+R0106,Midwest,45-54,Male,Basic,12,Very Unsatisfied,No,Android,0
+R0107,South,18-24,Nonbinary,Pro,14,Very Satisfied,Yes,Android,1
+R0108,West,35-44,Female,Pro,42,Satisfied,Yes,Web,0
+R0109,South,35-44,Female,Basic,4,Unsatisfied,No,Web,1
+R0110,West,45-54,Male,Pro,61,Unsatisfied,No,Android,4
+R0111,West,55+,Female,Basic,20,Neutral,Yes,iOS,0
+R0112,Northeast,35-44,Female,Basic,12,Neutral,Yes,Web,3
+R0113,Northeast,35-44,Female,Basic,23,Neutral,No,Web,0
+R0114,Northeast,55+,Male,Basic,10,Very Unsatisfied,No,Web,0
+R0115,Northeast,25-34,Female,Pro,57,Satisfied,Yes,iOS,5
+R0116,Northeast,55+,Female,Basic,9,Very Unsatisfied,No,iOS,0
+R0117,West,18-24,Female,Basic,39,Satisfied,No,iOS,0
+R0118,South,25-34,Female,Enterprise,59,Satisfied,No,Android,1
+R0119,Northeast,25-34,Male,Pro,66,Very Unsatisfied,No,Android,0
+R0120,South,35-44,Female,Basic,14,Neutral,Yes,Android,4
+R0121,Northeast,45-54,Male,Enterprise,59,Very Satisfied,Yes,iOS,4
+R0122,Northeast,18-24,Female,Basic,56,Very Unsatisfied,No,Web,1
+R0123,West,18-24,Male,Basic,46,Unsatisfied,Yes,Web,2
+R0124,West,55+,Male,Pro,52,Satisfied,Yes,Web,1
+R0125,South,25-34,Female,Basic,27,Neutral,Yes,iOS,0
+R0126,Midwest,18-24,Female,Pro,14,Very Satisfied,Yes,iOS,3
+R0127,Midwest,18-24,Male,Basic,69,Unsatisfied,No,Web,0
+R0128,West,55+,Male,Pro,31,Neutral,No,Desktop,2
+R0129,Midwest,18-24,Male,Basic,32,Very Satisfied,Yes,Web,1
+R0130,West,25-34,Male,Basic,51,Very Unsatisfied,No,Desktop,0
+R0131,West,18-24,Male,Basic,27,Very Satisfied,Yes,Desktop,0
+R0132,West,55+,Female,Basic,50,Unsatisfied,No,iOS,5
+R0133,South,18-24,Male,Basic,21,Neutral,No,iOS,0
+R0134,South,45-54,Male,Basic,4,Satisfied,Yes,Android,2
+R0135,West,35-44,Male,Enterprise,41,Satisfied,Yes,Android,2
+R0136,West,25-34,Male,Enterprise,17,Satisfied,Yes,Desktop,1
+R0137,West,55+,Male,Enterprise,23,Satisfied,Yes,Desktop,0
+R0138,Midwest,25-34,Male,Basic,61,Satisfied,Yes,Android,0
+R0139,Midwest,45-54,Male,Pro,52,Very Satisfied,Yes,Web,4
+R0140,Midwest,45-54,Male,Basic,53,Unsatisfied,No,Web,0
+R0141,Northeast,45-54,Nonbinary,Basic,4,Unsatisfied,Yes,iOS,2
+R0142,South,35-44,Female,Enterprise,18,Very Satisfied,Yes,Android,0
+R0143,Midwest,45-54,Female,Basic,55,Very Unsatisfied,Yes,Web,0
+R0144,South,55+,Male,Basic,13,Very Satisfied,No,Android,1
+R0145,Northeast,18-24,Male,Basic,13,Very Satisfied,Yes,iOS,0
+R0146,West,18-24,Female,Pro,60,Very Satisfied,Yes,Web,0
+R0147,West,35-44,Male,Pro,31,Neutral,No,Web,0
+R0148,Northeast,55+,Female,Basic,54,Unsatisfied,No,Desktop,2
+R0149,South,25-34,Nonbinary,Basic,53,Neutral,No,iOS,3
+R0150,Northeast,18-24,Nonbinary,Basic,19,Neutral,No,iOS,0
+R0151,South,45-54,Male,Basic,38,Unsatisfied,No,Web,2
+R0152,South,55+,Female,Basic,62,Neutral,No,Android,2
+R0153,West,45-54,Female,Pro,31,Satisfied,Yes,Web,4
+R0154,West,55+,Male,Pro,3,Satisfied,Yes,iOS,1
+R0155,Midwest,35-44,Female,Basic,8,Very Satisfied,Yes,Web,2
+R0156,Northeast,55+,Female,Pro,26,Unsatisfied,No,iOS,2
+R0157,Midwest,35-44,Male,Pro,31,Satisfied,No,Web,0
+R0158,South,45-54,Female,Enterprise,23,Very Satisfied,Yes,Web,2
+R0159,Northeast,45-54,Male,Pro,4,Satisfied,Yes,iOS,1
+R0160,West,35-44,Male,Enterprise,38,Satisfied,No,Web,0
+R0161,West,25-34,Male,Pro,4,Satisfied,No,iOS,0
+R0162,South,55+,Male,Basic,62,Satisfied,Yes,Web,0
+R0163,South,45-54,Male,Basic,59,Very Unsatisfied,No,Web,1
+R0164,West,18-24,Nonbinary,Pro,40,Satisfied,No,iOS,0
+R0165,South,35-44,Female,Pro,71,Satisfied,Yes,Desktop,1
+R0166,Midwest,25-34,Male,Pro,23,Very Satisfied,Yes,iOS,1
+R0167,Northeast,55+,Female,Enterprise,46,Very Satisfied,Yes,Web,2
+R0168,Northeast,45-54,Male,Basic,18,Satisfied,Yes,Web,0
+R0169,Northeast,55+,Male,Pro,52,Satisfied,Yes,iOS,0
+R0170,West,45-54,Male,Basic,18,Unsatisfied,No,Android,0
+R0171,South,55+,Male,Enterprise,31,Satisfied,No,Web,2
+R0172,Northeast,55+,Female,Enterprise,18,Satisfied,Yes,Web,2
+R0173,Northeast,45-54,Female,Pro,70,Satisfied,Yes,iOS,0
+R0174,Midwest,25-34,Female,Pro,34,Very Unsatisfied,No,Web,3
+R0175,Midwest,18-24,Female,Basic,66,Very Unsatisfied,No,Web,0
+R0176,South,55+,Female,Basic,34,Neutral,No,iOS,1
+R0177,Northeast,35-44,Female,Enterprise,47,Neutral,No,Desktop,2
+R0178,Northeast,25-34,Female,Pro,34,Satisfied,No,Desktop,2
+R0179,West,55+,Female,Pro,66,Satisfied,No,Web,0
+R0180,South,35-44,Male,Pro,2,Satisfied,No,Android,4
+R0181,Northeast,35-44,Female,Basic,66,Very Satisfied,Yes,Desktop,3
+R0182,South,25-34,Female,Pro,20,Neutral,Yes,Web,4
+R0183,Northeast,55+,Female,Basic,47,Very Unsatisfied,No,Desktop,2
+R0184,South,18-24,Nonbinary,Enterprise,4,Neutral,No,iOS,2
+R0185,West,18-24,Female,Pro,66,Satisfied,No,Android,0
+R0186,Midwest,35-44,Nonbinary,Pro,61,Neutral,No,Web,0
+R0187,South,55+,Male,Basic,26,Neutral,No,Desktop,1
+R0188,West,18-24,Male,Basic,72,Unsatisfied,No,iOS,2
+R0189,West,25-34,Nonbinary,Pro,57,Satisfied,No,Android,2
+R0190,Midwest,35-44,Female,Pro,53,Very Satisfied,Yes,iOS,4
+R0191,West,35-44,Female,Enterprise,10,Satisfied,Yes,Web,0
+R0192,Midwest,18-24,Female,Basic,13,Very Satisfied,Yes,Android,2
+R0193,South,18-24,Female,Basic,26,Neutral,No,Web,3
+R0194,Northeast,55+,Male,Pro,68,Neutral,Yes,Web,0
+R0195,Northeast,35-44,Female,Basic,30,Unsatisfied,Yes,Web,3
+R0196,South,18-24,Female,Basic,62,Neutral,Yes,Android,1
+R0197,Midwest,25-34,Male,Pro,26,Neutral,Yes,Web,4
+R0198,West,35-44,Male,Pro,44,Satisfied,No,Desktop,0
+R0199,Midwest,18-24,Female,Pro,49,Neutral,Yes,iOS,1
+R0200,Northeast,45-54,Male,Basic,65,Neutral,No,Web,0
+R0201,West,25-34,Male,Enterprise,62,Very Satisfied,Yes,Web,2
+R0202,Midwest,25-34,Female,Basic,37,Very Satisfied,Yes,Android,0
+R0203,Midwest,45-54,Male,Basic,9,Neutral,No,Android,2
+R0204,Midwest,45-54,Female,Basic,21,Very Satisfied,Yes,Android,5
+R0205,Northeast,55+,Female,Pro,11,Neutral,Yes,Web,4
+R0206,Northeast,55+,Nonbinary,Enterprise,14,Very Satisfied,Yes,Android,0
+R0207,Midwest,18-24,Male,Basic,64,Very Satisfied,Yes,Desktop,0
+R0208,West,45-54,Male,Basic,48,Satisfied,Yes,Web,0
+R0209,West,45-54,Male,Pro,56,Very Unsatisfied,No,Android,0
+R0210,Midwest,18-24,Female,Basic,47,Neutral,No,iOS,3
+R0211,West,25-34,Female,Basic,56,Neutral,No,Web,1
+R0212,Midwest,45-54,Male,Basic,33,Neutral,Yes,iOS,2
+R0213,Northeast,18-24,Female,Basic,42,Very Unsatisfied,No,Desktop,1
+R0214,Midwest,18-24,Female,Basic,39,Unsatisfied,No,Desktop,0
+R0215,Midwest,35-44,Female,Basic,8,Very Satisfied,Yes,iOS,2
+R0216,Northeast,25-34,Male,Basic,54,Unsatisfied,No,iOS,0
+R0217,South,25-34,Male,Pro,9,Very Satisfied,Yes,Web,1
+R0218,Northeast,35-44,Female,Basic,56,Neutral,Yes,iOS,2
+R0219,South,35-44,Nonbinary,Basic,5,Unsatisfied,Yes,Android,0
+R0220,West,25-34,Male,Pro,68,Satisfied,No,iOS,5
+R0221,Midwest,18-24,Female,Basic,46,Very Unsatisfied,No,Web,4
+R0222,West,18-24,Male,Basic,28,Neutral,No,Web,2
+R0223,Northeast,18-24,Male,Enterprise,60,Satisfied,Yes,iOS,0
+R0224,Northeast,45-54,Male,Basic,8,Unsatisfied,No,Android,1
+R0225,Midwest,45-54,Female,Enterprise,41,Unsatisfied,No,Android,4
+R0226,West,45-54,Female,Basic,46,Unsatisfied,No,Web,3
+R0227,Midwest,35-44,Female,Pro,60,Neutral,Yes,Web,3
+R0228,Northeast,45-54,Male,Basic,30,Neutral,No,Web,1
+R0229,Midwest,35-44,Female,Basic,20,Very Unsatisfied,No,Android,1
+R0230,West,35-44,Nonbinary,Basic,24,Unsatisfied,No,iOS,0
+R0231,West,55+,Female,Basic,56,Satisfied,Yes,Android,0
+R0232,Midwest,25-34,Female,Basic,39,Neutral,No,Desktop,0
+R0233,South,55+,Female,Basic,18,Neutral,No,Web,1
+R0234,Midwest,55+,Female,Enterprise,21,Satisfied,No,Desktop,0
+R0235,Northeast,25-34,Male,Basic,62,Unsatisfied,No,Web,3
+R0236,South,25-34,Male,Basic,2,Very Satisfied,Yes,Web,0
+R0237,West,35-44,Female,Basic,55,Very Satisfied,Yes,Android,2
+R0238,West,45-54,Male,Basic,46,Very Unsatisfied,No,Android,2
+R0239,Midwest,35-44,Female,Basic,18,Satisfied,Yes,Android,0
+R0240,Northeast,25-34,Female,Basic,62,Satisfied,Yes,Desktop,1
+R0241,West,55+,Male,Basic,5,Neutral,No,Web,1
+R0242,West,25-34,Male,Basic,49,Unsatisfied,No,iOS,2
+R0243,Northeast,55+,Female,Basic,36,Satisfied,No,Web,2
+R0244,West,35-44,Female,Pro,4,Very Satisfied,Yes,Web,3
+R0245,Midwest,55+,Female,Enterprise,59,Very Satisfied,Yes,Web,0
+R0246,West,35-44,Male,Basic,29,Very Satisfied,No,iOS,0
+R0247,Midwest,45-54,Male,Basic,54,Neutral,Yes,Android,0
+R0248,Northeast,18-24,Female,Pro,49,Very Satisfied,Yes,iOS,0
+R0249,South,25-34,Female,Pro,20,Satisfied,No,iOS,4
+R0250,Northeast,55+,Nonbinary,Enterprise,31,Very Satisfied,Yes,iOS,2
+R0251,Midwest,18-24,Female,Basic,12,Satisfied,Yes,Android,0
+R0252,Midwest,45-54,Female,Basic,50,Neutral,Yes,iOS,2
+R0253,West,35-44,Male,Basic,3,Satisfied,No,Android,2
+R0254,Midwest,45-54,Female,Pro,17,Satisfied,Yes,Web,0
+R0255,South,25-34,Male,Pro,40,Very Satisfied,Yes,iOS,1
+R0256,Northeast,45-54,Female,Enterprise,7,Satisfied,No,Web,1
+R0257,West,35-44,Female,Enterprise,29,Satisfied,Yes,Web,2
+R0258,Midwest,55+,Male,Basic,59,Very Satisfied,Yes,Web,0
+R0259,Northeast,35-44,Female,Pro,55,Satisfied,Yes,Android,1
+R0260,West,55+,Female,Basic,32,Satisfied,Yes,Web,0
+R0261,Midwest,45-54,Male,Enterprise,45,Satisfied,No,Web,1
+R0262,Midwest,25-34,Male,Pro,10,Satisfied,Yes,Web,2
+R0263,South,55+,Male,Enterprise,38,Satisfied,No,iOS,4
+R0264,West,18-24,Female,Pro,50,Satisfied,No,Web,1
+R0265,South,35-44,Male,Basic,56,Neutral,Yes,iOS,1
+R0266,West,55+,Male,Enterprise,39,Satisfied,Yes,Desktop,2
+R0267,West,35-44,Male,Basic,20,Neutral,Yes,Web,3
+R0268,West,25-34,Male,Pro,23,Very Satisfied,Yes,Web,3
+R0269,West,18-24,Male,Basic,52,Very Satisfied,Yes,Android,2
+R0270,Northeast,25-34,Female,Basic,61,Unsatisfied,No,iOS,0
+R0271,South,18-24,Male,Pro,60,Neutral,Yes,Android,0
+R0272,Midwest,45-54,Male,Basic,71,Neutral,No,Web,1
+R0273,Midwest,55+,Female,Pro,22,Satisfied,Yes,iOS,1
+R0274,South,55+,Male,Basic,43,Satisfied,Yes,Web,1
+R0275,West,18-24,Female,Enterprise,60,Satisfied,No,Web,0
+R0276,West,35-44,Female,Basic,15,Neutral,No,Android,0
+R0277,Midwest,45-54,Female,Pro,64,Satisfied,Yes,Android,1
+R0278,South,25-34,Male,Pro,71,Very Satisfied,Yes,Web,0
+R0279,Northeast,45-54,Male,Enterprise,14,Very Satisfied,No,iOS,0
+R0280,South,55+,Male,Enterprise,65,Very Satisfied,Yes,Android,1
+R0281,Northeast,45-54,Male,Basic,71,Neutral,No,iOS,1
+R0282,Northeast,18-24,Male,Basic,72,Neutral,Yes,Web,1
+R0283,South,35-44,Nonbinary,Basic,17,Neutral,Yes,Web,0
+R0284,Northeast,25-34,Female,Basic,64,Very Satisfied,Yes,iOS,4
+R0285,Midwest,18-24,Male,Enterprise,5,Satisfied,Yes,iOS,0
+R0286,West,25-34,Male,Basic,31,Satisfied,Yes,Android,1
+R0287,Northeast,18-24,Female,Basic,1,Satisfied,Yes,Desktop,0
+R0288,Northeast,55+,Female,Enterprise,21,Very Satisfied,No,iOS,3
+R0289,West,45-54,Male,Pro,34,Neutral,Yes,Android,0
+R0290,Midwest,45-54,Female,Enterprise,66,Satisfied,No,iOS,0
+R0291,South,18-24,Female,Basic,17,Neutral,Yes,Desktop,2
+R0292,West,35-44,Female,Pro,33,Very Satisfied,Yes,Web,0
+R0293,Northeast,25-34,Female,Basic,53,Neutral,No,Web,1
+R0294,Northeast,18-24,Female,Basic,45,Very Satisfied,Yes,iOS,2
+R0295,West,35-44,Male,Pro,24,Satisfied,Yes,iOS,0
+R0296,West,35-44,Male,Pro,5,Very Satisfied,Yes,Android,0
+R0297,Midwest,18-24,Male,Pro,29,Very Satisfied,Yes,Web,5
+R0298,South,35-44,Nonbinary,Basic,14,Neutral,No,Android,2
+R0299,Northeast,18-24,Male,Basic,9,Very Satisfied,Yes,iOS,0
+R0300,South,35-44,Male,Basic,71,Neutral,Yes,Desktop,0
+R0301,Midwest,18-24,Female,Pro,11,Very Satisfied,Yes,Web,0
+R0302,Midwest,35-44,Male,Basic,34,Neutral,No,Android,0
+R0303,West,55+,Female,Basic,11,Very Unsatisfied,No,iOS,0
+R0304,Northeast,35-44,Male,Pro,17,Very Satisfied,Yes,iOS,2
+R0305,Midwest,55+,Female,Basic,66,Very Satisfied,No,iOS,0
+R0306,Midwest,18-24,Female,Basic,7,Satisfied,Yes,iOS,5
+R0307,South,55+,Male,Pro,49,Neutral,No,Web,0
+R0308,West,25-34,Male,Basic,29,Neutral,No,Web,0
+R0309,South,55+,Female,Pro,43,Very Unsatisfied,Yes,iOS,4
+R0310,Northeast,35-44,Male,Pro,68,Satisfied,Yes,Web,4
+R0311,West,35-44,Male,Enterprise,5,Unsatisfied,No,iOS,0
+R0312,Midwest,55+,Male,Enterprise,63,Satisfied,Yes,Desktop,1
+R0313,South,18-24,Female,Basic,19,Unsatisfied,No,Android,1
+R0314,West,55+,Female,Basic,9,Unsatisfied,Yes,Web,1
+R0315,South,45-54,Female,Pro,31,Very Unsatisfied,No,iOS,4
+R0316,South,18-24,Male,Pro,14,Unsatisfied,No,Android,1
+R0317,West,18-24,Female,Basic,65,Very Satisfied,Yes,Android,2
+R0318,South,35-44,Male,Basic,13,Unsatisfied,Yes,Android,1
+R0319,West,55+,Male,Basic,55,Neutral,No,iOS,5
+R0320,Northeast,35-44,Female,Pro,45,Satisfied,Yes,Android,0
+R0321,West,35-44,Male,Basic,39,Satisfied,No,Web,1
+R0322,Midwest,35-44,Female,Enterprise,24,Very Satisfied,Yes,Web,1
+R0323,Northeast,25-34,Male,Pro,33,Very Satisfied,Yes,Web,3
+R0324,West,25-34,Male,Enterprise,40,Neutral,Yes,Desktop,1
+R0325,Northeast,55+,Male,Basic,68,Very Satisfied,Yes,Desktop,4
+R0326,South,35-44,Female,Basic,31,Very Satisfied,Yes,Desktop,2
+R0327,Northeast,45-54,Male,Basic,71,Very Unsatisfied,No,Web,2
+R0328,West,25-34,Male,Pro,37,Very Satisfied,No,Desktop,1
+R0329,South,45-54,Male,Basic,36,Neutral,No,Android,0
+R0330,South,35-44,Female,Basic,13,Unsatisfied,Yes,iOS,0
+R0331,Midwest,35-44,Female,Basic,68,Neutral,Yes,Web,0
+R0332,Midwest,25-34,Male,Basic,70,Satisfied,Yes,iOS,0
+R0333,South,45-54,Male,Pro,71,Neutral,No,Web,3
+R0334,Midwest,55+,Male,Enterprise,34,Satisfied,Yes,Desktop,4
+R0335,Northeast,25-34,Female,Enterprise,38,Neutral,Yes,Web,0
+R0336,West,55+,Female,Basic,17,Unsatisfied,No,Web,3
+R0337,Midwest,35-44,Male,Basic,36,Neutral,No,Web,2
+R0338,South,25-34,Female,Enterprise,28,Neutral,Yes,iOS,3
+R0339,West,35-44,Female,Enterprise,32,Satisfied,No,Web,3
+R0340,Northeast,55+,Male,Basic,37,Satisfied,Yes,Web,1
+R0341,Northeast,18-24,Female,Basic,48,Satisfied,No,Web,4
+R0342,West,18-24,Female,Basic,70,Very Satisfied,Yes,iOS,1
+R0343,Midwest,18-24,Male,Basic,59,Neutral,No,iOS,0
+R0344,West,25-34,Female,Pro,3,Very Unsatisfied,No,iOS,3
+R0345,Northeast,35-44,Female,Enterprise,52,Very Satisfied,No,Android,0
+R0346,Midwest,35-44,Male,Basic,7,Unsatisfied,No,Web,0
+R0347,Midwest,25-34,Male,Pro,2,Neutral,Yes,Android,1
+R0348,South,18-24,Female,Basic,31,Very Satisfied,Yes,Web,1
+R0349,Northeast,18-24,Male,Basic,27,Neutral,No,iOS,5
+R0350,Midwest,25-34,Male,Enterprise,41,Satisfied,Yes,iOS,2
+R0351,South,55+,Female,Basic,37,Very Satisfied,Yes,iOS,1
+R0352,Midwest,55+,Female,Basic,20,Neutral,Yes,iOS,0
+R0353,South,18-24,Male,Pro,56,Very Satisfied,No,Web,5
+R0354,Midwest,18-24,Male,Basic,65,Neutral,Yes,Android,0
+R0355,West,18-24,Female,Pro,8,Very Satisfied,Yes,Web,4
+R0356,South,35-44,Nonbinary,Basic,32,Very Unsatisfied,No,iOS,0
+R0357,Midwest,55+,Male,Basic,25,Neutral,Yes,Web,1
+R0358,West,45-54,Female,Basic,52,Unsatisfied,Yes,Android,1
+R0359,South,35-44,Male,Pro,26,Neutral,No,Web,0
+R0360,West,18-24,Male,Pro,20,Satisfied,Yes,Web,1
+R0361,Midwest,55+,Female,Pro,41,Unsatisfied,No,Web,0
+R0362,Midwest,25-34,Nonbinary,Basic,3,Very Satisfied,No,Web,0
+R0363,West,25-34,Female,Pro,53,Satisfied,Yes,Android,0
+R0364,Northeast,18-24,Male,Pro,69,Neutral,No,Android,4
+R0365,Northeast,18-24,Male,Pro,21,Satisfied,Yes,Web,0
+R0366,Midwest,18-24,Female,Pro,59,Neutral,Yes,Desktop,1
+R0367,West,25-34,Female,Pro,29,Satisfied,Yes,Web,1
+R0368,South,25-34,Male,Basic,47,Very Satisfied,No,iOS,1
+R0369,Midwest,45-54,Male,Enterprise,69,Satisfied,Yes,iOS,0
+R0370,Midwest,45-54,Male,Basic,36,Very Satisfied,Yes,Web,0
+R0371,Midwest,55+,Male,Basic,3,Neutral,No,iOS,0
+R0372,South,35-44,Female,Enterprise,41,Satisfied,No,Android,0
+R0373,Northeast,35-44,Female,Enterprise,49,Very Satisfied,Yes,Android,0
+R0374,Northeast,25-34,Female,Basic,14,Satisfied,Yes,Web,5
+R0375,Northeast,18-24,Male,Basic,10,Neutral,No,Web,1
+R0376,West,35-44,Female,Enterprise,6,Neutral,Yes,Web,3
+R0377,West,55+,Male,Enterprise,13,Satisfied,Yes,Web,2
+R0378,South,25-34,Female,Pro,59,Satisfied,Yes,iOS,4
+R0379,West,55+,Male,Basic,72,Very Unsatisfied,No,Desktop,2
+R0380,South,35-44,Nonbinary,Basic,10,Very Unsatisfied,No,Web,1
+R0381,South,45-54,Male,Basic,27,Neutral,No,Desktop,2
+R0382,Northeast,35-44,Male,Enterprise,48,Neutral,No,Android,3
+R0383,Northeast,18-24,Female,Basic,46,Neutral,No,Desktop,1
+R0384,Northeast,18-24,Male,Basic,3,Neutral,No,iOS,5
+R0385,West,55+,Male,Basic,60,Neutral,Yes,Web,1
+R0386,South,55+,Nonbinary,Enterprise,61,Very Satisfied,Yes,iOS,4
+R0387,Northeast,55+,Female,Basic,25,Satisfied,Yes,Web,4
+R0388,South,18-24,Female,Basic,62,Unsatisfied,Yes,Web,1
+R0389,Northeast,35-44,Female,Basic,57,Satisfied,No,Web,0
+R0390,South,35-44,Female,Enterprise,35,Satisfied,No,Web,0
+R0391,South,45-54,Male,Basic,1,Neutral,Yes,Web,0
+R0392,West,45-54,Male,Basic,27,Neutral,No,Web,4
+R0393,West,18-24,Male,Basic,25,Unsatisfied,No,Web,1
+R0394,Northeast,35-44,Female,Pro,32,Very Satisfied,Yes,iOS,1
+R0395,West,35-44,Female,Basic,2,Neutral,Yes,Web,0
+R0396,West,35-44,Male,Basic,56,Satisfied,Yes,Desktop,2
+R0397,West,45-54,Male,Basic,60,Satisfied,Yes,Web,3
+R0398,South,35-44,Male,Enterprise,18,Satisfied,Yes,Android,2
+R0399,South,18-24,Nonbinary,Basic,2,Neutral,No,Web,2
+R0400,West,35-44,Female,Pro,66,Very Satisfied,Yes,iOS,0
+R0401,Midwest,25-34,Female,Pro,33,Neutral,Yes,Android,4
+R0402,Midwest,18-24,Nonbinary,Enterprise,64,Satisfied,Yes,iOS,1
+R0403,Midwest,35-44,Female,Basic,36,Satisfied,Yes,iOS,1
+R0404,South,35-44,Male,Basic,13,Unsatisfied,Yes,Web,0
+R0405,Midwest,55+,Male,Enterprise,65,Very Satisfied,Yes,Android,1
+R0406,West,25-34,Male,Pro,61,Satisfied,Yes,Android,1
+R0407,Northeast,25-34,Male,Pro,17,Very Satisfied,Yes,Desktop,0
+R0408,West,55+,Male,Basic,5,Very Satisfied,Yes,Web,1
+R0409,West,25-34,Female,Basic,62,Satisfied,Yes,iOS,2
+R0410,Northeast,55+,Male,Basic,45,Unsatisfied,No,Web,0
+R0411,Midwest,35-44,Female,Basic,28,Neutral,Yes,Android,1
+R0412,West,25-34,Male,Enterprise,21,Satisfied,Yes,Desktop,2
+R0413,West,25-34,Male,Pro,23,Satisfied,No,Web,1
+R0414,Midwest,45-54,Female,Enterprise,35,Satisfied,Yes,Android,0
+R0415,West,55+,Male,Basic,23,Satisfied,Yes,Web,4
+R0416,Midwest,25-34,Male,Basic,55,Neutral,No,Web,0
+R0417,Northeast,45-54,Female,Enterprise,29,Very Satisfied,Yes,Desktop,2
+R0418,Midwest,55+,Female,Pro,60,Very Satisfied,Yes,Web,3
+R0419,West,35-44,Male,Pro,31,Neutral,No,Android,1
+R0420,Northeast,45-54,Nonbinary,Pro,8,Satisfied,Yes,iOS,1
+R0421,South,55+,Male,Basic,67,Satisfied,Yes,iOS,2
+R0422,Midwest,45-54,Male,Basic,37,Neutral,Yes,Android,0
+R0423,Midwest,55+,Nonbinary,Pro,14,Very Unsatisfied,No,Web,3
+R0424,Midwest,18-24,Male,Pro,53,Very Satisfied,Yes,Web,0
+R0425,West,45-54,Female,Basic,14,Satisfied,Yes,Desktop,1
+R0426,South,55+,Female,Enterprise,68,Satisfied,No,Desktop,0
+R0427,West,18-24,Male,Pro,44,Satisfied,No,Web,0
+R0428,South,45-54,Male,Enterprise,57,Very Satisfied,Yes,Web,0
+R0429,South,35-44,Female,Pro,33,Neutral,No,iOS,3
+R0430,South,55+,Male,Basic,45,Very Satisfied,No,iOS,1
+R0431,Midwest,18-24,Male,Basic,16,Unsatisfied,No,Web,2
+R0432,Midwest,55+,Male,Basic,48,Neutral,No,Web,0
+R0433,Midwest,45-54,Male,Basic,53,Satisfied,Yes,Android,3
+R0434,Midwest,35-44,Female,Pro,15,Very Satisfied,Yes,iOS,0
+R0435,West,45-54,Male,Basic,31,Neutral,Yes,Web,1
+R0436,South,35-44,Male,Pro,17,Very Satisfied,Yes,iOS,2
+R0437,West,25-34,Female,Enterprise,23,Satisfied,Yes,iOS,2
+R0438,Northeast,55+,Female,Pro,45,Neutral,Yes,Android,0
+R0439,Northeast,35-44,Female,Basic,61,Satisfied,Yes,iOS,4
+R0440,West,35-44,Male,Basic,26,Neutral,Yes,Web,0
+R0441,Northeast,55+,Male,Basic,36,Satisfied,Yes,Web,0
+R0442,South,55+,Female,Pro,19,Satisfied,Yes,Desktop,1
+R0443,West,18-24,Female,Basic,57,Neutral,Yes,iOS,4
+R0444,Midwest,55+,Male,Pro,23,Satisfied,Yes,iOS,2
+R0445,West,25-34,Male,Basic,34,Neutral,No,iOS,2
+R0446,South,25-34,Nonbinary,Pro,18,Satisfied,Yes,iOS,1
+R0447,Northeast,45-54,Male,Pro,47,Neutral,No,Android,2
+R0448,South,25-34,Female,Basic,29,Very Unsatisfied,No,iOS,1
+R0449,Northeast,18-24,Nonbinary,Basic,18,Neutral,No,Web,1
+R0450,West,55+,Male,Basic,11,Neutral,No,Web,2
+R0451,South,25-34,Female,Basic,24,Very Satisfied,Yes,Web,4
+R0452,West,25-34,Male,Pro,67,Unsatisfied,Yes,Android,3
+R0453,Midwest,25-34,Male,Basic,43,Unsatisfied,Yes,Android,1
+R0454,Northeast,35-44,Female,Enterprise,31,Unsatisfied,Yes,iOS,0
+R0455,West,25-34,Female,Pro,11,Neutral,No,Web,5
+R0456,Northeast,45-54,Female,Enterprise,51,Neutral,No,iOS,1
+R0457,Northeast,35-44,Male,Basic,59,Satisfied,Yes,Desktop,0
+R0458,Northeast,35-44,Male,Basic,29,Very Satisfied,Yes,Web,0
+R0459,West,45-54,Male,Basic,5,Neutral,Yes,Android,4
+R0460,South,18-24,Female,Pro,6,Satisfied,No,Android,1
+R0461,Midwest,35-44,Female,Pro,24,Very Satisfied,Yes,iOS,1
+R0462,Midwest,35-44,Male,Pro,9,Very Satisfied,Yes,Web,1
+R0463,Northeast,35-44,Female,Basic,52,Neutral,No,Web,1
+R0464,South,18-24,Male,Basic,27,Satisfied,No,Desktop,2
+R0465,West,55+,Female,Basic,5,Satisfied,No,Desktop,3
+R0466,Midwest,18-24,Female,Enterprise,32,Satisfied,Yes,iOS,1
+R0467,Northeast,18-24,Female,Enterprise,42,Unsatisfied,No,Web,0
+R0468,West,25-34,Female,Enterprise,70,Neutral,Yes,Web,5
+R0469,West,35-44,Male,Basic,26,Very Unsatisfied,No,Desktop,3
+R0470,West,35-44,Male,Basic,59,Satisfied,Yes,Web,0
+R0471,South,35-44,Nonbinary,Basic,72,Satisfied,Yes,Android,0
+R0472,South,25-34,Male,Basic,13,Unsatisfied,No,iOS,0
+R0473,South,45-54,Female,Basic,26,Neutral,No,Desktop,3
+R0474,West,18-24,Male,Pro,13,Satisfied,Yes,Web,1
+R0475,Midwest,45-54,Male,Pro,58,Unsatisfied,No,Web,1
+R0476,Northeast,25-34,Female,Basic,43,Very Unsatisfied,No,iOS,0
+R0477,West,25-34,Female,Pro,38,Very Satisfied,Yes,Desktop,0
+R0478,Midwest,45-54,Female,Basic,5,Satisfied,Yes,Web,1
+R0479,Midwest,45-54,Female,Basic,28,Satisfied,Yes,Web,0
+R0480,South,55+,Female,Pro,54,Very Satisfied,Yes,Web,3
+R0481,West,45-54,Male,Pro,28,Satisfied,Yes,Android,0
+R0482,Northeast,35-44,Female,Basic,59,Very Satisfied,Yes,Web,0
+R0483,West,18-24,Female,Basic,26,Neutral,No,Web,0
+R0484,South,25-34,Male,Basic,34,Very Satisfied,Yes,Web,5
+R0485,Northeast,25-34,Female,Basic,17,Very Satisfied,Yes,Web,0
+R0486,South,45-54,Male,Pro,3,Very Satisfied,Yes,iOS,1
+R0487,Northeast,25-34,Male,Enterprise,7,Unsatisfied,No,Android,2
+R0488,Midwest,45-54,Male,Enterprise,65,Neutral,No,iOS,1
+R0489,Midwest,35-44,Female,Basic,14,Neutral,No,Desktop,2
+R0490,Midwest,35-44,Female,Enterprise,14,Very Satisfied,Yes,Web,3
+R0491,Midwest,55+,Female,Pro,24,Satisfied,No,Web,0
+R0492,Midwest,55+,Male,Basic,29,Satisfied,Yes,iOS,0
+R0493,Northeast,18-24,Male,Basic,71,Very Unsatisfied,No,iOS,0
+R0494,Northeast,18-24,Male,Basic,71,Unsatisfied,No,Desktop,0
+R0495,Midwest,25-34,Male,Basic,22,Satisfied,Yes,Web,0
+R0496,Northeast,25-34,Male,Pro,35,Unsatisfied,No,iOS,0
+R0497,West,45-54,Nonbinary,Enterprise,8,Unsatisfied,Yes,Desktop,2
+R0498,Midwest,35-44,Female,Pro,72,Very Unsatisfied,No,iOS,0
+R0499,Northeast,55+,Female,Basic,8,Satisfied,No,iOS,3
+R0500,South,45-54,Female,Enterprise,4,Satisfied,No,Web,5
+R0501,South,18-24,Female,Basic,63,Satisfied,Yes,iOS,1
+R0502,Northeast,35-44,Female,Basic,8,Very Unsatisfied,No,Web,1
+R0503,Midwest,18-24,Nonbinary,Pro,15,Neutral,No,Android,2
+R0504,West,35-44,Female,Basic,21,Neutral,Yes,Desktop,1
+R0505,West,55+,Female,Enterprise,17,Satisfied,Yes,Web,0
+R0506,West,55+,Male,Enterprise,3,Very Satisfied,Yes,iOS,2
+R0507,South,35-44,Female,Basic,34,Very Satisfied,Yes,Android,2
+R0508,Northeast,18-24,Male,Basic,26,Unsatisfied,Yes,iOS,2
+R0509,West,25-34,Female,Pro,29,Neutral,No,Desktop,2
+R0510,Midwest,45-54,Female,Basic,3,Very Satisfied,Yes,iOS,1
+R0511,West,55+,Female,Enterprise,51,Very Satisfied,Yes,Web,0
+R0512,South,45-54,Male,Pro,25,Unsatisfied,Yes,Desktop,2
+R0513,South,25-34,Nonbinary,Basic,33,Very Unsatisfied,Yes,iOS,1
+R0514,South,25-34,Male,Enterprise,63,Very Satisfied,Yes,Web,0
+R0515,West,18-24,Female,Enterprise,56,Very Satisfied,Yes,Web,1
+R0516,Northeast,55+,Male,Basic,63,Satisfied,No,Web,2
+R0517,Northeast,25-34,Female,Pro,50,Neutral,Yes,iOS,3
+R0518,Midwest,55+,Female,Pro,58,Neutral,No,iOS,1
+R0519,Northeast,25-34,Male,Basic,47,Neutral,No,iOS,0
+R0520,Midwest,55+,Female,Pro,13,Unsatisfied,No,iOS,0
+R0521,West,55+,Female,Pro,48,Neutral,No,iOS,5
+R0522,Northeast,55+,Female,Basic,42,Neutral,Yes,Web,0
+R0523,West,25-34,Female,Basic,68,Very Satisfied,Yes,Web,0
+R0524,South,35-44,Nonbinary,Basic,17,Very Satisfied,No,Web,0
+R0525,Northeast,18-24,Male,Pro,47,Neutral,No,iOS,1
+R0526,South,45-54,Female,Basic,22,Satisfied,No,Web,0
+R0527,Midwest,18-24,Male,Pro,41,Neutral,Yes,Desktop,0
+R0528,South,35-44,Female,Pro,5,Very Unsatisfied,No,Desktop,0
+R0529,Midwest,25-34,Female,Basic,5,Satisfied,No,Desktop,1
+R0530,Northeast,18-24,Female,Pro,15,Unsatisfied,Yes,Web,1
+R0531,West,25-34,Male,Pro,46,Satisfied,No,Web,1
+R0532,Northeast,18-24,Female,Pro,32,Neutral,Yes,Android,2
+R0533,South,55+,Female,Pro,46,Satisfied,No,iOS,0
+R0534,West,45-54,Female,Basic,72,Neutral,Yes,Web,1
+R0535,Midwest,18-24,Male,Pro,55,Unsatisfied,No,Web,2
+R0536,South,18-24,Female,Basic,66,Very Satisfied,Yes,iOS,2
+R0537,South,18-24,Male,Basic,39,Very Unsatisfied,No,Web,1
+R0538,West,45-54,Female,Pro,63,Satisfied,Yes,Desktop,1
+R0539,Midwest,55+,Female,Pro,31,Satisfied,Yes,iOS,0
+R0540,West,45-54,Female,Enterprise,35,Very Satisfied,Yes,Web,0
+R0541,Northeast,45-54,Female,Basic,21,Unsatisfied,No,iOS,5
+R0542,West,45-54,Male,Enterprise,21,Neutral,No,iOS,1
+R0543,West,18-24,Male,Pro,54,Unsatisfied,Yes,Android,3
+R0544,Northeast,25-34,Male,Basic,65,Very Unsatisfied,Yes,iOS,1
+R0545,Northeast,18-24,Female,Enterprise,72,Very Satisfied,Yes,Desktop,1
+R0546,Midwest,18-24,Male,Basic,48,Unsatisfied,No,Android,1
+R0547,Midwest,45-54,Female,Pro,23,Neutral,No,Web,0
+R0548,South,18-24,Nonbinary,Basic,53,Neutral,No,Desktop,0
+R0549,South,18-24,Male,Basic,32,Very Unsatisfied,No,Desktop,1
+R0550,South,45-54,Male,Enterprise,52,Neutral,No,Android,0
+R0551,Northeast,18-24,Female,Enterprise,10,Very Satisfied,Yes,iOS,5
+R0552,West,35-44,Female,Basic,26,Neutral,No,Web,2
+R0553,Northeast,18-24,Male,Pro,12,Satisfied,No,Android,4
+R0554,South,45-54,Female,Basic,63,Neutral,No,Web,3
+R0555,South,55+,Female,Pro,47,Unsatisfied,No,Web,3
+R0556,South,45-54,Female,Pro,52,Neutral,Yes,Android,1
+R0557,Midwest,55+,Female,Basic,48,Neutral,No,Web,5
+R0558,Northeast,55+,Female,Pro,48,Satisfied,No,Android,1
+R0559,West,55+,Female,Basic,34,Unsatisfied,Yes,Android,2
+R0560,Northeast,45-54,Female,Basic,8,Satisfied,Yes,iOS,1
+R0561,Midwest,35-44,Male,Basic,30,Very Unsatisfied,No,iOS,0
+R0562,South,18-24,Female,Pro,24,Satisfied,Yes,Web,3
+R0563,Midwest,18-24,Female,Basic,8,Neutral,No,Web,0
+R0564,South,45-54,Female,Basic,12,Neutral,No,Desktop,0
+R0565,Midwest,18-24,Female,Basic,56,Satisfied,Yes,Desktop,2
+R0566,South,18-24,Male,Enterprise,26,Satisfied,Yes,iOS,0
+R0567,South,35-44,Male,Enterprise,10,Neutral,No,Web,2
+R0568,Northeast,25-34,Male,Basic,49,Satisfied,Yes,Web,1
+R0569,Midwest,35-44,Male,Basic,29,Very Unsatisfied,No,Web,0
+R0570,West,18-24,Nonbinary,Basic,57,Neutral,No,Desktop,2
+R0571,Midwest,55+,Female,Pro,5,Neutral,No,iOS,0
+R0572,Midwest,25-34,Female,Basic,9,Satisfied,Yes,Web,1
+R0573,Midwest,18-24,Male,Pro,33,Satisfied,Yes,Web,0
+R0574,Midwest,25-34,Female,Basic,60,Satisfied,Yes,iOS,0
+R0575,Northeast,55+,Male,Pro,54,Satisfied,Yes,Android,1
+R0576,Northeast,55+,Female,Pro,60,Very Satisfied,Yes,Android,1
+R0577,Northeast,35-44,Nonbinary,Basic,19,Satisfied,Yes,Web,2
+R0578,Midwest,35-44,Female,Pro,31,Neutral,No,Web,0
+R0579,Northeast,35-44,Female,Basic,13,Very Unsatisfied,No,Web,1
+R0580,South,35-44,Female,Pro,57,Very Satisfied,Yes,Web,5
+R0581,South,55+,Male,Basic,40,Neutral,No,Web,3
+R0582,West,55+,Male,Basic,33,Neutral,No,Web,3
+R0583,Midwest,18-24,Nonbinary,Basic,65,Neutral,Yes,Android,0
+R0584,Northeast,45-54,Male,Basic,50,Neutral,Yes,Desktop,0
+R0585,South,45-54,Male,Pro,70,Unsatisfied,Yes,iOS,0
+R0586,Midwest,55+,Male,Basic,52,Very Satisfied,Yes,Web,2
+R0587,South,45-54,Male,Basic,18,Unsatisfied,No,Web,0
+R0588,Midwest,25-34,Male,Basic,63,Neutral,Yes,Desktop,0
+R0589,West,55+,Female,Basic,11,Very Satisfied,Yes,Web,1
+R0590,South,55+,Female,Basic,65,Very Satisfied,Yes,Web,0
+R0591,Northeast,18-24,Male,Basic,64,Neutral,No,Android,1
+R0592,Northeast,18-24,Male,Pro,22,Very Satisfied,No,Desktop,1
+R0593,South,25-34,Female,Enterprise,33,Very Satisfied,No,Web,1
+R0594,Midwest,18-24,Male,Pro,5,Very Satisfied,Yes,Web,2
+R0595,Northeast,25-34,Female,Basic,23,Very Satisfied,Yes,Web,0
+R0596,West,45-54,Male,Basic,10,Satisfied,Yes,Web,0
+R0597,West,45-54,Female,Enterprise,60,Neutral,No,Web,0
+R0598,West,55+,Male,Basic,51,Satisfied,No,Desktop,2
+R0599,Midwest,18-24,Female,Pro,65,Satisfied,Yes,iOS,1
+R0600,South,35-44,Male,Enterprise,48,Satisfied,No,iOS,0
+R0601,Northeast,55+,Male,Basic,4,Unsatisfied,Yes,Web,1
+R0602,West,25-34,Female,Basic,47,Unsatisfied,No,Web,0
+R0603,South,55+,Nonbinary,Basic,17,Unsatisfied,No,Desktop,3
+R0604,South,25-34,Female,Pro,58,Satisfied,Yes,Web,4
+R0605,Northeast,35-44,Male,Basic,63,Satisfied,Yes,Web,0
+R0606,West,25-34,Male,Enterprise,34,Very Satisfied,Yes,iOS,0
+R0607,West,18-24,Male,Pro,19,Unsatisfied,No,Web,3
+R0608,South,18-24,Male,Pro,72,Satisfied,No,Web,4
+R0609,South,55+,Male,Enterprise,47,Satisfied,Yes,Web,1
+R0610,West,35-44,Male,Pro,72,Satisfied,No,Desktop,0
+R0611,West,18-24,Male,Basic,66,Very Satisfied,Yes,Web,0
+R0612,Northeast,55+,Female,Basic,70,Satisfied,Yes,Desktop,3
+R0613,Northeast,55+,Female,Basic,31,Neutral,Yes,Android,1
+R0614,West,45-54,Female,Basic,64,Satisfied,Yes,Android,1
+R0615,Midwest,18-24,Male,Enterprise,20,Neutral,No,Web,0
+R0616,West,55+,Male,Pro,6,Very Unsatisfied,No,Web,1
+R0617,West,55+,Male,Basic,40,Satisfied,Yes,Web,0
+R0618,South,25-34,Female,Basic,12,Neutral,No,Web,0
+R0619,Midwest,25-34,Male,Enterprise,6,Neutral,Yes,Web,0
+R0620,Midwest,18-24,Male,Basic,2,Unsatisfied,Yes,iOS,0
+R0621,Midwest,25-34,Female,Enterprise,1,Very Satisfied,Yes,Web,1
+R0622,South,55+,Female,Pro,57,Very Satisfied,Yes,iOS,2
+R0623,West,25-34,Male,Pro,43,Neutral,No,iOS,2
+R0624,Midwest,35-44,Male,Enterprise,40,Unsatisfied,Yes,Web,0
+R0625,South,45-54,Male,Basic,40,Satisfied,Yes,Web,2
+R0626,Midwest,18-24,Male,Pro,49,Satisfied,Yes,Android,3
+R0627,South,55+,Male,Enterprise,54,Very Satisfied,Yes,Desktop,1
+R0628,West,55+,Female,Pro,3,Unsatisfied,No,Android,0
+R0629,West,18-24,Female,Pro,68,Neutral,No,Android,0
+R0630,South,25-34,Female,Enterprise,52,Satisfied,Yes,Android,0
+R0631,Midwest,35-44,Male,Basic,52,Neutral,Yes,Android,5
+R0632,Midwest,45-54,Male,Pro,28,Very Unsatisfied,No,iOS,3
+R0633,West,45-54,Female,Enterprise,12,Very Satisfied,Yes,iOS,0
+R0634,South,45-54,Female,Basic,8,Satisfied,Yes,Desktop,0
+R0635,West,18-24,Nonbinary,Basic,23,Neutral,No,iOS,2
+R0636,Northeast,25-34,Male,Basic,50,Very Satisfied,Yes,Desktop,0
+R0637,Northeast,25-34,Male,Enterprise,17,Satisfied,Yes,Android,1
+R0638,West,25-34,Female,Basic,47,Satisfied,Yes,iOS,1
+R0639,Midwest,18-24,Female,Basic,25,Satisfied,No,Web,0
+R0640,South,55+,Male,Basic,71,Neutral,Yes,iOS,2
+R0641,Midwest,25-34,Male,Enterprise,66,Satisfied,Yes,iOS,1
+R0642,West,18-24,Female,Enterprise,63,Unsatisfied,No,Web,1
+R0643,West,35-44,Female,Basic,11,Unsatisfied,Yes,Android,0
+R0644,West,45-54,Nonbinary,Pro,34,Neutral,No,Android,1
+R0645,Midwest,35-44,Female,Basic,18,Neutral,Yes,Web,1
+R0646,Northeast,18-24,Female,Enterprise,32,Satisfied,Yes,iOS,0
+R0647,South,55+,Female,Basic,40,Neutral,No,Web,0
+R0648,Midwest,55+,Male,Basic,1,Very Satisfied,No,Web,4
+R0649,West,18-24,Female,Basic,43,Satisfied,No,Android,1
+R0650,Midwest,18-24,Male,Pro,32,Satisfied,Yes,iOS,0
+R0651,West,18-24,Nonbinary,Basic,63,Very Satisfied,Yes,Android,0
+R0652,West,25-34,Female,Basic,1,Satisfied,No,Web,0
+R0653,Midwest,45-54,Female,Basic,42,Very Unsatisfied,No,iOS,1
+R0654,South,35-44,Female,Pro,54,Satisfied,Yes,Web,2
+R0655,South,25-34,Male,Enterprise,32,Neutral,Yes,Web,0
+R0656,Northeast,35-44,Male,Basic,35,Neutral,Yes,Web,3
+R0657,West,55+,Female,Basic,36,Unsatisfied,Yes,iOS,0
+R0658,West,35-44,Female,Basic,43,Neutral,No,Web,4
+R0659,South,25-34,Male,Enterprise,54,Very Unsatisfied,No,Web,4
+R0660,South,18-24,Male,Basic,14,Very Unsatisfied,No,iOS,0
+R0661,South,55+,Female,Basic,59,Unsatisfied,Yes,Web,4
+R0662,Northeast,18-24,Male,Basic,59,Neutral,Yes,Web,2
+R0663,West,45-54,Female,Basic,14,Neutral,No,Web,1
+R0664,Midwest,55+,Female,Basic,29,Very Satisfied,Yes,Web,1
+R0665,West,18-24,Female,Pro,61,Very Unsatisfied,No,Desktop,3
+R0666,Northeast,55+,Male,Enterprise,32,Very Satisfied,Yes,Desktop,3
+R0667,South,18-24,Female,Enterprise,44,Neutral,Yes,Web,5
+R0668,Northeast,45-54,Male,Basic,37,Satisfied,Yes,iOS,1
+R0669,Midwest,18-24,Female,Enterprise,18,Satisfied,Yes,Web,2
+R0670,Northeast,35-44,Male,Enterprise,23,Very Satisfied,Yes,Web,0
+R0671,Midwest,35-44,Female,Basic,30,Neutral,Yes,iOS,1
+R0672,South,55+,Male,Basic,43,Very Unsatisfied,No,iOS,0
+R0673,Midwest,25-34,Female,Basic,46,Unsatisfied,Yes,Web,1
+R0674,Midwest,25-34,Male,Basic,46,Very Satisfied,Yes,Web,2
+R0675,Northeast,18-24,Male,Basic,16,Very Satisfied,Yes,Web,5
+R0676,South,18-24,Male,Basic,59,Unsatisfied,No,iOS,2
+R0677,South,35-44,Male,Pro,21,Unsatisfied,Yes,iOS,2
+R0678,West,18-24,Male,Pro,16,Satisfied,No,Web,4
+R0679,Midwest,35-44,Female,Pro,8,Satisfied,Yes,iOS,1
+R0680,West,55+,Female,Enterprise,57,Satisfied,No,Android,0
+R0681,South,45-54,Female,Pro,4,Unsatisfied,No,Android,3
+R0682,Midwest,45-54,Male,Basic,29,Satisfied,No,Web,2
+R0683,Northeast,25-34,Male,Pro,71,Unsatisfied,No,Web,0
+R0684,Midwest,35-44,Male,Basic,36,Very Unsatisfied,No,Android,4
+R0685,Midwest,55+,Female,Basic,68,Satisfied,Yes,Android,0
+R0686,West,55+,Female,Basic,67,Very Satisfied,Yes,Web,1
+R0687,Northeast,45-54,Female,Pro,37,Very Satisfied,Yes,Android,2
+R0688,South,25-34,Male,Basic,64,Neutral,Yes,Web,4
+R0689,South,18-24,Male,Pro,48,Satisfied,Yes,Android,2
+R0690,Northeast,25-34,Female,Basic,6,Neutral,Yes,Desktop,0
+R0691,Northeast,35-44,Male,Enterprise,9,Very Satisfied,Yes,Android,5
+R0692,West,25-34,Male,Basic,72,Satisfied,Yes,Web,0
+R0693,Northeast,35-44,Male,Basic,6,Satisfied,Yes,iOS,0
+R0694,Midwest,18-24,Nonbinary,Pro,46,Satisfied,No,Android,0
+R0695,Midwest,25-34,Female,Basic,3,Satisfied,Yes,Web,0
+R0696,West,45-54,Male,Pro,71,Satisfied,Yes,Web,0
+R0697,Midwest,18-24,Male,Enterprise,70,Very Satisfied,Yes,iOS,0
+R0698,West,18-24,Female,Pro,70,Neutral,Yes,iOS,0
+R0699,Northeast,25-34,Female,Basic,71,Unsatisfied,No,Web,0
+R0700,Northeast,55+,Female,Basic,17,Neutral,No,Desktop,0
+R0701,Midwest,25-34,Female,Enterprise,20,Satisfied,No,Android,2
+R0702,South,55+,Male,Pro,24,Satisfied,Yes,Web,1
+R0703,South,25-34,Male,Pro,16,Satisfied,Yes,Web,2
+R0704,Northeast,45-54,Female,Pro,68,Very Satisfied,Yes,Desktop,5
+R0705,South,55+,Male,Basic,5,Unsatisfied,No,iOS,0
+R0706,South,35-44,Nonbinary,Pro,58,Satisfied,Yes,iOS,1
+R0707,Northeast,45-54,Female,Enterprise,7,Very Satisfied,Yes,Web,2
+R0708,South,45-54,Female,Basic,24,Satisfied,Yes,Web,0
+R0709,Midwest,18-24,Male,Basic,66,Very Satisfied,Yes,iOS,0
+R0710,Midwest,45-54,Male,Basic,34,Satisfied,Yes,Web,2
+R0711,South,25-34,Female,Pro,2,Very Satisfied,Yes,iOS,5
+R0712,Midwest,45-54,Male,Pro,19,Satisfied,Yes,iOS,1
+R0713,West,45-54,Female,Enterprise,31,Very Satisfied,No,Web,0
+R0714,Northeast,55+,Male,Enterprise,12,Unsatisfied,No,Web,0
+R0715,South,55+,Female,Basic,63,Satisfied,Yes,Desktop,2
+R0716,Midwest,55+,Female,Enterprise,29,Satisfied,Yes,iOS,2
+R0717,South,55+,Nonbinary,Basic,19,Unsatisfied,No,Android,2
+R0718,Northeast,35-44,Female,Pro,31,Satisfied,No,Desktop,1
+R0719,West,55+,Female,Pro,65,Satisfied,Yes,Desktop,1
+R0720,Northeast,45-54,Male,Pro,16,Neutral,Yes,Web,0
+R0721,Midwest,18-24,Male,Basic,30,Neutral,No,Android,2
+R0722,South,45-54,Male,Basic,7,Neutral,No,Web,1
+R0723,South,18-24,Male,Basic,12,Very Satisfied,Yes,iOS,2
+R0724,Midwest,55+,Female,Basic,36,Very Satisfied,No,Web,3
+R0725,West,18-24,Male,Basic,10,Satisfied,Yes,Desktop,0
+R0726,Northeast,45-54,Female,Basic,7,Very Satisfied,Yes,Web,0
+R0727,South,25-34,Nonbinary,Basic,59,Unsatisfied,No,Desktop,4
+R0728,Northeast,35-44,Male,Basic,16,Satisfied,Yes,Web,2
+R0729,Midwest,55+,Female,Basic,31,Neutral,Yes,Web,3
+R0730,West,25-34,Female,Basic,25,Unsatisfied,No,Web,5
+R0731,Midwest,55+,Male,Pro,4,Unsatisfied,Yes,Android,0
+R0732,South,35-44,Female,Basic,9,Unsatisfied,No,Android,1
+R0733,Midwest,18-24,Male,Basic,58,Satisfied,Yes,Android,0
+R0734,West,18-24,Female,Basic,4,Unsatisfied,No,iOS,1
+R0735,South,25-34,Male,Basic,48,Neutral,No,Android,1
+R0736,South,35-44,Female,Enterprise,49,Satisfied,Yes,Web,1
+R0737,Midwest,18-24,Male,Pro,28,Neutral,No,Android,0
+R0738,Midwest,18-24,Female,Enterprise,3,Satisfied,No,Web,3
+R0739,South,18-24,Female,Basic,64,Neutral,No,Web,0
+R0740,South,25-34,Female,Enterprise,47,Satisfied,Yes,iOS,4
+R0741,Northeast,45-54,Nonbinary,Basic,69,Satisfied,Yes,Android,0
+R0742,Northeast,45-54,Female,Basic,37,Very Satisfied,Yes,Web,0
+R0743,Midwest,18-24,Female,Pro,35,Neutral,Yes,Web,3
+R0744,South,25-34,Female,Enterprise,4,Very Satisfied,Yes,Web,1
+R0745,South,55+,Female,Basic,22,Unsatisfied,No,Desktop,3
+R0746,West,35-44,Male,Enterprise,58,Neutral,No,Android,0
+R0747,Northeast,45-54,Male,Basic,34,Neutral,Yes,Web,1
+R0748,West,25-34,Female,Basic,62,Neutral,Yes,iOS,5
+R0749,West,18-24,Nonbinary,Basic,56,Very Satisfied,Yes,Web,2
+R0750,South,45-54,Male,Basic,16,Very Satisfied,Yes,iOS,1
+R0751,West,45-54,Male,Basic,20,Satisfied,Yes,iOS,0
+R0752,Midwest,25-34,Female,Basic,23,Satisfied,Yes,Desktop,0
+R0753,Northeast,55+,Female,Basic,6,Neutral,Yes,Web,3
+R0754,Midwest,45-54,Male,Enterprise,30,Very Satisfied,Yes,Android,4
+R0755,South,45-54,Male,Enterprise,29,Satisfied,Yes,Android,0
+R0756,South,35-44,Male,Pro,28,Unsatisfied,No,Desktop,0
+R0757,South,25-34,Male,Pro,47,Unsatisfied,No,Web,0
+R0758,Midwest,35-44,Male,Enterprise,33,Unsatisfied,No,Android,0
+R0759,Midwest,45-54,Female,Basic,69,Neutral,Yes,Web,2
+R0760,Northeast,25-34,Female,Basic,61,Unsatisfied,No,iOS,1
+R0761,West,45-54,Female,Basic,29,Unsatisfied,No,Android,3
+R0762,West,25-34,Nonbinary,Pro,29,Satisfied,Yes,Desktop,3
+R0763,South,45-54,Female,Basic,41,Unsatisfied,No,Desktop,2
+R0764,South,25-34,Male,Basic,49,Satisfied,Yes,Android,5
+R0765,West,35-44,Nonbinary,Pro,10,Satisfied,Yes,Web,0
+R0766,Midwest,45-54,Female,Basic,36,Unsatisfied,Yes,Web,1
+R0767,West,35-44,Male,Basic,3,Satisfied,Yes,Web,2
+R0768,South,25-34,Female,Pro,66,Very Unsatisfied,No,iOS,0
+R0769,West,18-24,Female,Basic,36,Unsatisfied,Yes,iOS,0
+R0770,West,35-44,Male,Basic,59,Satisfied,No,Web,1
+R0771,West,25-34,Nonbinary,Basic,50,Satisfied,Yes,Web,0
+R0772,Northeast,25-34,Male,Pro,53,Very Satisfied,Yes,Web,1
+R0773,West,25-34,Male,Pro,25,Neutral,Yes,iOS,0
+R0774,Midwest,55+,Male,Basic,66,Neutral,No,Web,3
+R0775,Northeast,18-24,Nonbinary,Enterprise,19,Satisfied,Yes,Android,1
+R0776,Midwest,25-34,Male,Pro,23,Satisfied,Yes,Desktop,2
+R0777,Northeast,25-34,Female,Basic,14,Very Satisfied,Yes,Desktop,3
+R0778,West,45-54,Male,Basic,45,Unsatisfied,Yes,Android,4
+R0779,South,45-54,Female,Pro,46,Very Satisfied,Yes,Web,0
+R0780,Midwest,45-54,Male,Pro,34,Very Satisfied,Yes,Web,0
+R0781,West,35-44,Female,Basic,50,Unsatisfied,Yes,Desktop,1
+R0782,South,55+,Male,Enterprise,17,Satisfied,Yes,iOS,2
+R0783,South,35-44,Female,Pro,62,Unsatisfied,Yes,Desktop,0
+R0784,West,45-54,Female,Pro,32,Very Unsatisfied,No,Desktop,1
+R0785,West,35-44,Male,Pro,7,Very Satisfied,Yes,Web,0
+R0786,Northeast,35-44,Male,Pro,59,Satisfied,Yes,iOS,1
+R0787,West,55+,Female,Basic,13,Very Satisfied,No,Android,4
+R0788,Midwest,55+,Female,Enterprise,67,Neutral,Yes,Desktop,1
+R0789,South,35-44,Male,Basic,29,Unsatisfied,No,Android,0
+R0790,West,18-24,Male,Basic,31,Satisfied,No,Web,0
+R0791,Midwest,35-44,Female,Enterprise,72,Very Unsatisfied,Yes,Web,0
+R0792,Midwest,18-24,Female,Pro,14,Unsatisfied,Yes,Web,2
+R0793,Northeast,45-54,Male,Pro,15,Satisfied,No,iOS,1
+R0794,West,18-24,Female,Pro,56,Satisfied,No,Desktop,1
+R0795,South,55+,Female,Pro,40,Unsatisfied,No,iOS,0
+R0796,Northeast,45-54,Male,Pro,14,Satisfied,Yes,Android,0
+R0797,Northeast,25-34,Male,Pro,20,Satisfied,No,Web,0
+R0798,West,45-54,Female,Enterprise,17,Very Satisfied,Yes,Desktop,4
+R0799,South,35-44,Female,Basic,62,Very Unsatisfied,No,Web,0
+R0800,Midwest,35-44,Nonbinary,Basic,54,Unsatisfied,No,Android,0
+R0801,Midwest,35-44,Male,Basic,3,Very Satisfied,Yes,Desktop,0
+R0802,West,25-34,Female,Basic,45,Satisfied,Yes,Desktop,0
+R0803,West,55+,Nonbinary,Basic,60,Satisfied,Yes,Web,1
+R0804,South,35-44,Female,Pro,1,Very Satisfied,Yes,Desktop,4
+R0805,West,45-54,Male,Pro,32,Satisfied,Yes,Web,3
+R0806,Northeast,45-54,Female,Basic,55,Neutral,No,Web,5
+R0807,West,18-24,Female,Pro,20,Satisfied,No,Web,3
+R0808,West,25-34,Male,Basic,61,Satisfied,No,iOS,0
+R0809,Midwest,45-54,Male,Basic,65,Very Unsatisfied,No,iOS,0
+R0810,Midwest,55+,Male,Basic,66,Very Unsatisfied,No,iOS,0
+R0811,Northeast,25-34,Male,Basic,4,Very Satisfied,Yes,Android,0
+R0812,West,25-34,Male,Basic,64,Satisfied,Yes,Web,0
+R0813,South,45-54,Male,Enterprise,57,Satisfied,Yes,Android,1
+R0814,West,45-54,Male,Enterprise,27,Satisfied,No,Web,0
+R0815,Midwest,18-24,Female,Pro,54,Satisfied,Yes,Desktop,0
+R0816,Northeast,45-54,Female,Basic,16,Satisfied,Yes,Web,1
+R0817,Midwest,25-34,Male,Pro,60,Unsatisfied,Yes,Web,2
+R0818,Northeast,45-54,Male,Enterprise,6,Very Satisfied,Yes,Web,0
+R0819,Midwest,25-34,Female,Pro,66,Satisfied,No,Web,3
+R0820,South,35-44,Female,Pro,14,Neutral,Yes,Android,0
+R0821,South,25-34,Male,Basic,21,Satisfied,Yes,Desktop,1
+R0822,South,55+,Female,Enterprise,30,Very Satisfied,Yes,Web,0
+R0823,West,55+,Female,Basic,12,Unsatisfied,Yes,Web,2
+R0824,Midwest,45-54,Male,Pro,54,Satisfied,No,iOS,4
+R0825,West,18-24,Male,Pro,34,Neutral,Yes,Android,2
+R0826,West,55+,Male,Basic,42,Very Satisfied,Yes,Android,0
+R0827,Northeast,25-34,Male,Basic,65,Neutral,Yes,Android,0
+R0828,Midwest,55+,Female,Pro,55,Satisfied,Yes,iOS,0
+R0829,Midwest,25-34,Female,Basic,10,Neutral,Yes,Web,0
+R0830,West,35-44,Male,Pro,28,Unsatisfied,Yes,Web,4
+R0831,West,45-54,Female,Basic,5,Very Satisfied,Yes,Web,0
+R0832,Northeast,55+,Male,Pro,53,Unsatisfied,No,Web,1
+R0833,South,35-44,Female,Enterprise,10,Very Unsatisfied,No,Web,0
+R0834,Midwest,45-54,Female,Basic,47,Neutral,Yes,iOS,1
+R0835,Northeast,25-34,Nonbinary,Basic,2,Unsatisfied,No,Web,3
+R0836,West,25-34,Male,Basic,13,Unsatisfied,No,Android,0
+R0837,Northeast,25-34,Female,Pro,31,Satisfied,Yes,iOS,2
+R0838,South,45-54,Male,Basic,59,Very Unsatisfied,No,iOS,0
+R0839,West,18-24,Male,Basic,51,Unsatisfied,Yes,iOS,2
+R0840,Northeast,25-34,Nonbinary,Basic,16,Very Satisfied,Yes,Android,2
+R0841,Northeast,55+,Female,Enterprise,37,Unsatisfied,Yes,iOS,0
+R0842,West,35-44,Female,Enterprise,16,Satisfied,Yes,Android,2
+R0843,South,25-34,Male,Basic,18,Unsatisfied,Yes,Desktop,3
+R0844,South,35-44,Female,Basic,45,Very Satisfied,Yes,Web,2
+R0845,Midwest,55+,Female,Pro,39,Very Satisfied,Yes,Desktop,0
+R0846,Northeast,35-44,Female,Basic,51,Satisfied,Yes,Web,0
+R0847,South,45-54,Male,Enterprise,51,Very Satisfied,Yes,Web,1
+R0848,West,25-34,Male,Pro,51,Neutral,Yes,Android,1
+R0849,South,55+,Female,Pro,5,Very Satisfied,Yes,Web,0
+R0850,Northeast,55+,Male,Pro,22,Satisfied,No,Web,0
+R0851,Northeast,45-54,Male,Pro,10,Satisfied,No,Android,1
+R0852,West,18-24,Female,Basic,34,Neutral,No,Web,3
+R0853,South,18-24,Male,Pro,71,Very Satisfied,Yes,Web,1
+R0854,West,55+,Female,Enterprise,29,Unsatisfied,No,iOS,0
+R0855,West,18-24,Female,Basic,5,Very Satisfied,Yes,Desktop,1
+R0856,Northeast,35-44,Female,Enterprise,56,Very Satisfied,Yes,Web,0
+R0857,West,25-34,Female,Basic,8,Unsatisfied,No,iOS,0
+R0858,Northeast,45-54,Male,Basic,29,Unsatisfied,No,iOS,3
+R0859,South,55+,Female,Basic,18,Neutral,No,Android,0
+R0860,West,35-44,Female,Pro,28,Unsatisfied,Yes,Desktop,3
+R0861,Midwest,55+,Male,Basic,42,Unsatisfied,Yes,Android,1
+R0862,West,25-34,Female,Basic,48,Unsatisfied,No,Web,0
+R0863,West,35-44,Female,Enterprise,14,Neutral,Yes,Web,0
+R0864,West,55+,Male,Enterprise,24,Very Satisfied,Yes,Android,0
+R0865,Midwest,18-24,Male,Basic,21,Unsatisfied,Yes,Web,1
+R0866,Midwest,45-54,Male,Enterprise,35,Very Satisfied,Yes,Web,3
+R0867,West,35-44,Male,Pro,2,Neutral,No,Web,0
+R0868,Northeast,45-54,Female,Basic,49,Unsatisfied,No,Web,2
+R0869,West,25-34,Male,Enterprise,22,Very Satisfied,Yes,Android,3
+R0870,West,45-54,Male,Basic,17,Neutral,No,iOS,0
+R0871,West,35-44,Male,Pro,3,Satisfied,Yes,iOS,5
+R0872,Midwest,55+,Female,Basic,30,Neutral,Yes,Web,0
+R0873,Northeast,45-54,Male,Enterprise,14,Very Satisfied,Yes,iOS,0
+R0874,Northeast,25-34,Female,Pro,49,Satisfied,No,iOS,1
+R0875,West,35-44,Female,Pro,52,Neutral,Yes,Android,1
+R0876,Midwest,35-44,Nonbinary,Basic,28,Satisfied,Yes,iOS,0
+R0877,Midwest,55+,Female,Pro,58,Very Satisfied,Yes,Web,1
+R0878,Northeast,25-34,Male,Enterprise,65,Very Satisfied,Yes,Web,1
+R0879,Midwest,25-34,Female,Basic,47,Very Satisfied,Yes,iOS,1
+R0880,West,45-54,Female,Pro,60,Satisfied,Yes,Web,0
+R0881,West,45-54,Female,Pro,3,Very Satisfied,Yes,Desktop,0
+R0882,Midwest,18-24,Male,Basic,72,Neutral,Yes,iOS,1
+R0883,Northeast,35-44,Male,Basic,21,Satisfied,No,Android,0
+R0884,Northeast,45-54,Male,Basic,4,Satisfied,Yes,Web,0
+R0885,West,45-54,Male,Pro,64,Satisfied,Yes,iOS,1
+R0886,Midwest,55+,Male,Basic,56,Unsatisfied,No,iOS,0
+R0887,West,25-34,Male,Basic,39,Satisfied,Yes,iOS,1
+R0888,West,18-24,Female,Enterprise,13,Very Satisfied,Yes,iOS,5
+R0889,Midwest,35-44,Female,Pro,39,Neutral,Yes,Web,3
+R0890,South,45-54,Female,Enterprise,69,Very Satisfied,Yes,Web,3
+R0891,West,45-54,Male,Pro,72,Neutral,No,Desktop,5
+R0892,Northeast,35-44,Nonbinary,Basic,14,Very Unsatisfied,No,iOS,3
+R0893,West,35-44,Male,Basic,31,Unsatisfied,No,Web,0
+R0894,Midwest,18-24,Male,Enterprise,19,Satisfied,Yes,iOS,0
+R0895,West,25-34,Male,Basic,50,Neutral,Yes,Desktop,1
+R0896,Northeast,18-24,Female,Pro,4,Very Satisfied,No,Android,2
+R0897,Midwest,35-44,Female,Basic,65,Neutral,Yes,Desktop,1
+R0898,West,18-24,Female,Basic,29,Unsatisfied,No,Desktop,2
+R0899,South,45-54,Female,Basic,8,Very Unsatisfied,Yes,Android,0
+R0900,South,55+,Male,Basic,1,Satisfied,Yes,iOS,2
+R0901,West,18-24,Male,Pro,41,Satisfied,Yes,Web,1
+R0902,West,45-54,Female,Basic,23,Neutral,No,iOS,4
+R0903,Midwest,35-44,Female,Basic,16,Neutral,Yes,Android,1
+R0904,Northeast,55+,Male,Basic,55,Unsatisfied,No,iOS,0
+R0905,Northeast,18-24,Male,Basic,14,Unsatisfied,Yes,Web,2
+R0906,West,45-54,Female,Enterprise,16,Very Satisfied,Yes,Web,1
+R0907,West,18-24,Nonbinary,Basic,57,Satisfied,Yes,Android,3
+R0908,South,25-34,Male,Basic,39,Neutral,No,Web,0
+R0909,South,55+,Nonbinary,Pro,61,Unsatisfied,Yes,Web,4
+R0910,Northeast,25-34,Female,Basic,24,Unsatisfied,No,Web,1
+R0911,West,55+,Male,Basic,2,Neutral,No,iOS,1
+R0912,West,55+,Male,Basic,25,Satisfied,Yes,Android,0
+R0913,West,35-44,Male,Basic,37,Very Satisfied,Yes,Web,0
+R0914,Midwest,55+,Female,Pro,64,Very Satisfied,Yes,Android,4
+R0915,South,18-24,Female,Pro,26,Unsatisfied,Yes,Web,3
+R0916,South,55+,Male,Basic,2,Satisfied,No,Web,1
+R0917,South,18-24,Male,Basic,36,Neutral,No,Web,3
+R0918,South,18-24,Female,Basic,14,Unsatisfied,No,Web,1
+R0919,Northeast,55+,Female,Basic,29,Satisfied,Yes,Android,2
+R0920,Northeast,25-34,Male,Basic,36,Satisfied,Yes,Web,0
+R0921,Northeast,25-34,Male,Pro,44,Very Satisfied,Yes,Web,1
+R0922,Northeast,35-44,Nonbinary,Pro,27,Satisfied,No,Web,0
+R0923,South,45-54,Male,Pro,39,Very Satisfied,Yes,Web,5
+R0924,Midwest,45-54,Female,Basic,8,Neutral,Yes,Desktop,0
+R0925,South,45-54,Male,Basic,60,Unsatisfied,No,Android,1
+R0926,Midwest,25-34,Male,Enterprise,47,Satisfied,Yes,Web,2
+R0927,Northeast,25-34,Female,Pro,59,Satisfied,Yes,iOS,3
+R0928,Northeast,25-34,Male,Basic,50,Neutral,No,Android,0
+R0929,South,55+,Female,Basic,29,Very Satisfied,Yes,Web,2
+R0930,Northeast,55+,Nonbinary,Enterprise,29,Neutral,No,Web,0
+R0931,Northeast,55+,Male,Enterprise,65,Neutral,Yes,iOS,0
+R0932,Midwest,18-24,Male,Pro,41,Satisfied,No,Web,0
+R0933,South,35-44,Male,Pro,47,Satisfied,Yes,Web,0
+R0934,South,25-34,Female,Basic,43,Unsatisfied,No,Web,0
+R0935,West,35-44,Male,Basic,23,Unsatisfied,No,Web,1
+R0936,West,45-54,Male,Basic,50,Unsatisfied,Yes,Web,1
+R0937,Midwest,35-44,Female,Basic,7,Very Satisfied,Yes,Web,0
+R0938,Midwest,25-34,Male,Enterprise,17,Very Satisfied,Yes,Web,0
+R0939,South,25-34,Female,Basic,22,Satisfied,Yes,Web,4
+R0940,Northeast,55+,Female,Basic,7,Satisfied,Yes,Web,0
+R0941,Midwest,18-24,Female,Basic,9,Very Satisfied,Yes,iOS,0
+R0942,Northeast,18-24,Male,Pro,43,Neutral,Yes,iOS,1
+R0943,South,35-44,Male,Pro,31,Satisfied,Yes,Web,1
+R0944,South,18-24,Female,Basic,18,Satisfied,No,Web,1
+R0945,Midwest,35-44,Male,Enterprise,57,Neutral,Yes,Android,0
+R0946,Northeast,35-44,Female,Pro,29,Very Satisfied,Yes,iOS,4
+R0947,Northeast,35-44,Male,Pro,71,Very Satisfied,Yes,Desktop,0
+R0948,South,25-34,Male,Pro,8,Neutral,Yes,Web,1
+R0949,Midwest,45-54,Male,Pro,42,Very Unsatisfied,No,Desktop,1
+R0950,Northeast,25-34,Male,Basic,43,Unsatisfied,Yes,Web,0
+R0951,West,18-24,Female,Basic,16,Unsatisfied,No,iOS,0
+R0952,South,18-24,Female,Enterprise,54,Satisfied,Yes,Web,0
+R0953,Midwest,25-34,Female,Basic,67,Satisfied,Yes,Desktop,3
+R0954,Midwest,35-44,Male,Basic,31,Neutral,Yes,Web,0
+R0955,West,45-54,Male,Pro,17,Satisfied,No,iOS,0
+R0956,South,25-34,Nonbinary,Pro,31,Unsatisfied,Yes,Desktop,0
+R0957,Northeast,25-34,Female,Basic,11,Unsatisfied,No,Android,5
+R0958,West,55+,Male,Basic,1,Neutral,No,iOS,4
+R0959,Northeast,25-34,Female,Basic,66,Neutral,No,Desktop,0
+R0960,West,45-54,Male,Basic,44,Unsatisfied,Yes,Android,1
+R0961,South,25-34,Male,Enterprise,69,Very Satisfied,Yes,Android,1
+R0962,West,25-34,Female,Basic,30,Neutral,Yes,Web,0
+R0963,Northeast,25-34,Female,Basic,43,Unsatisfied,Yes,Web,2
+R0964,Northeast,35-44,Male,Basic,23,Satisfied,Yes,Desktop,0
+R0965,Northeast,25-34,Male,Basic,66,Very Unsatisfied,No,Desktop,1
+R0966,West,18-24,Male,Basic,13,Satisfied,Yes,iOS,1
+R0967,Midwest,25-34,Female,Basic,34,Satisfied,Yes,iOS,3
+R0968,South,18-24,Male,Basic,42,Unsatisfied,Yes,Web,0
+R0969,Midwest,45-54,Female,Pro,18,Very Satisfied,Yes,Android,1
+R0970,South,25-34,Male,Basic,49,Satisfied,No,iOS,0
+R0971,Northeast,18-24,Male,Basic,36,Satisfied,Yes,iOS,0
+R0972,West,55+,Male,Basic,26,Very Satisfied,No,Desktop,1
+R0973,Northeast,25-34,Male,Basic,55,Satisfied,Yes,Android,0
+R0974,Midwest,45-54,Female,Basic,67,Unsatisfied,No,Android,1
+R0975,South,55+,Male,Pro,57,Unsatisfied,No,Web,0
+R0976,Midwest,45-54,Male,Pro,32,Satisfied,Yes,Android,1
+R0977,West,25-34,Female,Basic,15,Neutral,Yes,iOS,0
+R0978,South,55+,Male,Basic,20,Satisfied,Yes,Web,2
+R0979,West,45-54,Female,Enterprise,9,Satisfied,Yes,Web,4
+R0980,Midwest,55+,Male,Basic,68,Neutral,No,Android,1
+R0981,West,35-44,Female,Basic,46,Very Unsatisfied,No,Android,0
+R0982,West,18-24,Female,Pro,15,Satisfied,No,Web,0
+R0983,West,35-44,Female,Pro,5,Unsatisfied,No,iOS,1
+R0984,Northeast,55+,Female,Basic,7,Very Satisfied,No,Android,1
+R0985,South,35-44,Male,Pro,43,Satisfied,Yes,iOS,0
+R0986,Northeast,25-34,Female,Pro,47,Very Satisfied,No,Web,1
+R0987,Midwest,55+,Male,Basic,1,Neutral,Yes,iOS,2
+R0988,West,18-24,Male,Enterprise,56,Satisfied,No,Android,2
+R0989,Northeast,25-34,Female,Pro,13,Very Satisfied,Yes,Desktop,0
+R0990,Northeast,35-44,Male,Pro,20,Satisfied,Yes,Web,1
+R0991,West,55+,Female,Enterprise,72,Very Satisfied,Yes,iOS,0
+R0992,West,55+,Female,Pro,71,Unsatisfied,No,Android,0
+R0993,Midwest,45-54,Male,Pro,36,Neutral,No,Android,1
+R0994,Northeast,45-54,Female,Enterprise,4,Neutral,No,Android,2
+R0995,Northeast,45-54,Male,Enterprise,26,Neutral,No,Android,0
+R0996,South,45-54,Female,Pro,35,Satisfied,Yes,iOS,2
+R0997,Northeast,18-24,Female,Basic,61,Satisfied,Yes,Web,0
+R0998,Midwest,35-44,Female,Pro,68,Very Unsatisfied,No,Desktop,1
+R0999,West,45-54,Female,Pro,71,Neutral,Yes,iOS,0
+R1000,Northeast,55+,Male,Enterprise,17,Very Satisfied,Yes,Web,3
+R1001,Midwest,35-44,Female,Pro,1,Neutral,Yes,Android,0
+R1002,Midwest,25-34,Female,Enterprise,67,Very Satisfied,No,Web,2
+R1003,West,18-24,Male,Basic,61,Satisfied,Yes,Web,0
+R1004,Northeast,55+,Female,Enterprise,59,Satisfied,Yes,Web,0
+R1005,Midwest,55+,Female,Basic,5,Unsatisfied,No,Web,2
+R1006,Northeast,35-44,Male,Enterprise,29,Very Satisfied,Yes,Web,1
+R1007,Northeast,25-34,Female,Pro,55,Neutral,Yes,Web,1
+R1008,West,35-44,Female,Pro,1,Very Unsatisfied,Yes,Web,5
+R1009,Midwest,25-34,Female,Pro,43,Neutral,Yes,Desktop,3
+R1010,South,55+,Female,Enterprise,22,Satisfied,No,Android,0
+R1011,West,45-54,Female,Pro,59,Satisfied,No,Web,0
+R1012,Midwest,25-34,Male,Enterprise,33,Very Satisfied,Yes,Desktop,1
+R1013,West,25-34,Female,Pro,24,Satisfied,Yes,Web,0
+R1014,South,55+,Female,Pro,16,Neutral,Yes,Web,3
+R1015,South,25-34,Female,Basic,19,Neutral,No,iOS,0
+R1016,Northeast,35-44,Female,Basic,9,Very Unsatisfied,Yes,Web,4
+R1017,Midwest,18-24,Male,Basic,59,Neutral,Yes,Web,3
+R1018,Northeast,45-54,Male,Pro,52,Neutral,Yes,Web,1
+R1019,South,55+,Male,Pro,30,Very Unsatisfied,No,iOS,1
+R1020,South,35-44,Nonbinary,Enterprise,8,Very Satisfied,Yes,iOS,2
+R1021,West,25-34,Female,Pro,70,Very Satisfied,Yes,Web,1
+R1022,South,18-24,Female,Enterprise,57,Very Satisfied,Yes,Web,0
+R1023,West,45-54,Female,Pro,67,Satisfied,Yes,Web,1
+R1024,South,18-24,Male,Enterprise,20,Neutral,Yes,Android,1
+R1025,Midwest,18-24,Male,Pro,42,Neutral,No,Desktop,0
+R1026,West,18-24,Male,Basic,44,Very Satisfied,Yes,Web,2
+R1027,West,35-44,Female,Enterprise,69,Neutral,Yes,iOS,2
+R1028,Northeast,25-34,Male,Pro,14,Neutral,No,iOS,0
+R1029,West,55+,Male,Basic,3,Unsatisfied,No,Web,0
+R1030,West,35-44,Male,Basic,26,Neutral,Yes,Desktop,4
+R1031,South,18-24,Male,Basic,40,Neutral,No,iOS,1
+R1032,South,25-34,Female,Pro,13,Very Satisfied,Yes,iOS,2
+R1033,Midwest,35-44,Female,Basic,32,Satisfied,Yes,Android,2
+R1034,South,35-44,Female,Basic,69,Satisfied,No,Web,0
+R1035,West,55+,Male,Enterprise,37,Very Satisfied,Yes,Android,1
+R1036,South,35-44,Female,Pro,23,Very Unsatisfied,No,Web,0
+R1037,South,45-54,Male,Pro,26,Neutral,No,Web,2
+R1038,West,18-24,Male,Enterprise,45,Satisfied,Yes,Android,1
+R1039,South,45-54,Female,Enterprise,63,Neutral,No,Web,2
+R1040,Northeast,18-24,Nonbinary,Basic,20,Satisfied,No,iOS,2
+R1041,South,18-24,Female,Basic,50,Neutral,Yes,iOS,0
+R1042,South,35-44,Nonbinary,Basic,47,Very Satisfied,Yes,iOS,3
+R1043,Northeast,55+,Female,Basic,26,Unsatisfied,Yes,Web,5
+R1044,South,25-34,Female,Enterprise,58,Satisfied,Yes,Desktop,0
+R1045,Northeast,35-44,Female,Pro,14,Very Satisfied,No,Web,0
+R1046,Midwest,25-34,Male,Basic,48,Very Satisfied,Yes,iOS,3
+R1047,South,25-34,Male,Pro,4,Satisfied,No,iOS,5
+R1048,West,55+,Male,Basic,15,Unsatisfied,No,Android,5
+R1049,Northeast,18-24,Male,Pro,16,Satisfied,No,Web,0
+R1050,West,18-24,Female,Basic,51,Very Satisfied,Yes,Android,1
+R1051,Northeast,18-24,Female,Basic,10,Very Satisfied,Yes,Web,0
+R1052,West,35-44,Male,Pro,64,Neutral,No,Android,0
+R1053,Midwest,35-44,Male,Basic,65,Unsatisfied,No,Web,0
+R1054,South,55+,Male,Enterprise,61,Unsatisfied,No,Web,0
+R1055,South,35-44,Male,Basic,5,Very Satisfied,Yes,iOS,3
+R1056,West,25-34,Male,Basic,51,Neutral,No,Web,0
+R1057,West,25-34,Female,Pro,12,Very Unsatisfied,No,Web,1
+R1058,West,55+,Female,Basic,15,Very Unsatisfied,No,Web,0
+R1059,South,25-34,Male,Pro,25,Unsatisfied,No,Desktop,0
+R1060,South,35-44,Male,Basic,10,Unsatisfied,No,Web,4
+R1061,Midwest,18-24,Female,Enterprise,35,Satisfied,Yes,iOS,2
+R1062,West,18-24,Male,Basic,68,Satisfied,Yes,Web,2
+R1063,West,25-34,Female,Basic,67,Neutral,No,Desktop,3
+R1064,South,25-34,Female,Basic,59,Neutral,Yes,Desktop,1
+R1065,South,35-44,Female,Basic,43,Unsatisfied,No,Desktop,1
+R1066,South,45-54,Female,Enterprise,44,Satisfied,Yes,Web,5
+R1067,Midwest,25-34,Female,Basic,65,Satisfied,Yes,iOS,1
+R1068,Midwest,35-44,Male,Pro,29,Very Satisfied,Yes,iOS,1
+R1069,West,45-54,Male,Basic,62,Satisfied,Yes,Android,1
+R1070,West,18-24,Male,Enterprise,22,Satisfied,Yes,iOS,5
+R1071,South,45-54,Male,Basic,55,Satisfied,No,Android,3
+R1072,South,55+,Female,Pro,13,Satisfied,No,Web,0
+R1073,West,18-24,Female,Basic,12,Satisfied,Yes,Desktop,0
+R1074,West,18-24,Female,Pro,48,Unsatisfied,No,Android,0
+R1075,Northeast,18-24,Male,Basic,62,Unsatisfied,No,Web,1
+R1076,West,25-34,Female,Basic,37,Unsatisfied,No,Desktop,0
+R1077,South,18-24,Female,Basic,66,Very Satisfied,No,Web,0
+R1078,Northeast,25-34,Male,Enterprise,45,Satisfied,Yes,Web,5
+R1079,South,35-44,Male,Pro,12,Neutral,No,iOS,1
+R1080,Northeast,18-24,Female,Pro,1,Very Satisfied,Yes,Web,0
+R1081,West,18-24,Female,Pro,59,Very Satisfied,No,iOS,1
+R1082,West,35-44,Male,Enterprise,64,Very Satisfied,Yes,Web,5
+R1083,Midwest,25-34,Male,Basic,68,Neutral,Yes,iOS,0
+R1084,Northeast,18-24,Male,Basic,34,Very Unsatisfied,Yes,Web,0
+R1085,West,55+,Male,Pro,39,Satisfied,No,Web,0
+R1086,South,18-24,Male,Pro,47,Satisfied,Yes,iOS,0
+R1087,Northeast,35-44,Female,Enterprise,26,Unsatisfied,No,Web,0
+R1088,South,55+,Female,Basic,68,Neutral,Yes,Web,5
+R1089,West,18-24,Male,Basic,23,Neutral,No,Desktop,0
+R1090,South,18-24,Nonbinary,Basic,3,Neutral,Yes,Web,1
+R1091,Northeast,55+,Male,Pro,2,Satisfied,Yes,Web,0
+R1092,Northeast,45-54,Male,Enterprise,57,Satisfied,Yes,Web,1
+R1093,Midwest,45-54,Female,Enterprise,61,Satisfied,Yes,iOS,0
+R1094,West,45-54,Male,Pro,33,Satisfied,Yes,Web,1
+R1095,Midwest,18-24,Male,Pro,45,Neutral,Yes,iOS,2
+R1096,West,18-24,Female,Basic,17,Neutral,Yes,Web,2
+R1097,Northeast,25-34,Male,Basic,50,Very Unsatisfied,No,Web,5
+R1098,Midwest,55+,Male,Pro,10,Satisfied,Yes,Web,3
+R1099,West,35-44,Male,Pro,63,Very Unsatisfied,No,Desktop,0
+R1100,West,35-44,Female,Basic,39,Neutral,No,Web,1
+R1101,South,18-24,Nonbinary,Pro,18,Unsatisfied,No,Web,2
+R1102,West,25-34,Male,Basic,3,Neutral,Yes,iOS,1
+R1103,West,35-44,Female,Basic,17,Satisfied,Yes,Desktop,0
+R1104,South,55+,Female,Basic,45,Very Satisfied,No,Web,3
+R1105,West,18-24,Male,Pro,26,Very Satisfied,No,Web,4
+R1106,Midwest,35-44,Female,Pro,55,Satisfied,Yes,iOS,1
+R1107,Midwest,45-54,Female,Basic,14,Unsatisfied,Yes,iOS,2
+R1108,Northeast,35-44,Male,Basic,36,Neutral,No,Android,0
+R1109,West,35-44,Female,Enterprise,43,Neutral,No,iOS,2
+R1110,West,55+,Female,Pro,37,Neutral,Yes,Web,0
+R1111,West,25-34,Male,Enterprise,17,Satisfied,No,Web,5
+R1112,Northeast,45-54,Male,Enterprise,63,Satisfied,No,Web,1
+R1113,Midwest,18-24,Female,Pro,54,Satisfied,Yes,Web,2
+R1114,South,45-54,Male,Pro,71,Neutral,No,Android,0
+R1115,West,45-54,Female,Pro,68,Unsatisfied,No,Web,2
+R1116,West,25-34,Nonbinary,Basic,40,Very Satisfied,Yes,Web,0
+R1117,South,18-24,Male,Pro,3,Very Satisfied,No,Android,1
+R1118,Midwest,18-24,Male,Pro,48,Satisfied,Yes,Web,2
+R1119,West,45-54,Female,Pro,42,Satisfied,Yes,Web,0
+R1120,South,45-54,Female,Basic,65,Satisfied,Yes,Web,0
+R1121,Northeast,35-44,Male,Basic,48,Satisfied,No,Desktop,0
+R1122,South,45-54,Female,Basic,20,Satisfied,Yes,Android,3
+R1123,West,18-24,Nonbinary,Basic,33,Satisfied,Yes,iOS,0
+R1124,Midwest,35-44,Male,Basic,50,Satisfied,No,Web,2
+R1125,South,18-24,Female,Basic,42,Satisfied,Yes,Android,1
+R1126,South,35-44,Male,Enterprise,23,Satisfied,No,Web,1
+R1127,West,55+,Female,Basic,33,Satisfied,No,Web,1
+R1128,South,45-54,Male,Pro,10,Satisfied,Yes,Desktop,3
+R1129,West,25-34,Female,Basic,2,Neutral,No,Android,0
+R1130,Northeast,18-24,Female,Pro,72,Satisfied,Yes,iOS,3
+R1131,Midwest,18-24,Female,Pro,3,Very Satisfied,No,Web,3
+R1132,Midwest,25-34,Male,Basic,18,Satisfied,No,Web,3
+R1133,Midwest,55+,Male,Pro,58,Satisfied,No,Web,2
+R1134,South,35-44,Female,Enterprise,20,Very Satisfied,Yes,Web,3
+R1135,Midwest,45-54,Male,Basic,67,Unsatisfied,No,Web,2
+R1136,West,25-34,Nonbinary,Enterprise,26,Satisfied,No,Web,0
+R1137,West,18-24,Female,Pro,17,Very Unsatisfied,No,Desktop,2
+R1138,South,55+,Male,Basic,63,Satisfied,Yes,Android,1
+R1139,Northeast,18-24,Female,Enterprise,15,Satisfied,No,Android,0
+R1140,West,18-24,Female,Pro,3,Neutral,Yes,Desktop,0
+R1141,South,35-44,Female,Basic,44,Satisfied,Yes,Web,0
+R1142,Northeast,25-34,Female,Enterprise,48,Very Satisfied,Yes,Android,1
+R1143,Northeast,45-54,Female,Basic,33,Very Unsatisfied,Yes,Android,4
+R1144,South,45-54,Male,Basic,34,Unsatisfied,No,iOS,0
+R1145,Northeast,55+,Male,Basic,33,Satisfied,Yes,Web,4
+R1146,South,35-44,Female,Basic,17,Neutral,No,Web,0
+R1147,South,25-34,Female,Basic,69,Very Unsatisfied,No,iOS,0
+R1148,South,25-34,Male,Basic,5,Satisfied,No,iOS,1
+R1149,West,25-34,Male,Basic,45,Unsatisfied,Yes,Android,0
+R1150,South,35-44,Male,Basic,5,Unsatisfied,Yes,Web,0
+R1151,Northeast,25-34,Female,Basic,29,Satisfied,Yes,Desktop,1
+R1152,South,25-34,Male,Basic,49,Very Satisfied,Yes,Web,1
+R1153,Midwest,35-44,Female,Basic,68,Unsatisfied,No,Desktop,0
+R1154,South,45-54,Male,Basic,62,Satisfied,Yes,Web,3
+R1155,West,55+,Male,Pro,44,Satisfied,No,iOS,0
+R1156,Midwest,25-34,Female,Basic,48,Very Satisfied,Yes,Web,1
+R1157,Midwest,45-54,Male,Basic,70,Satisfied,Yes,Desktop,1
+R1158,West,35-44,Female,Basic,53,Neutral,Yes,Web,3
+R1159,West,25-34,Female,Pro,48,Neutral,Yes,iOS,1
+R1160,South,35-44,Nonbinary,Pro,23,Very Satisfied,Yes,iOS,0
+R1161,Northeast,55+,Female,Basic,60,Satisfied,Yes,Web,4
+R1162,Northeast,55+,Male,Basic,53,Unsatisfied,No,Web,0
+R1163,West,55+,Female,Basic,15,Neutral,No,Web,3
+R1164,Northeast,45-54,Female,Basic,17,Satisfied,Yes,iOS,0
+R1165,Midwest,25-34,Female,Enterprise,27,Satisfied,No,iOS,0
+R1166,West,35-44,Female,Basic,56,Unsatisfied,Yes,Web,2
+R1167,South,45-54,Female,Basic,22,Very Unsatisfied,No,Web,2
+R1168,West,35-44,Male,Pro,48,Satisfied,No,iOS,3
+R1169,West,35-44,Male,Enterprise,58,Very Satisfied,Yes,Web,4
+R1170,Northeast,45-54,Female,Enterprise,35,Satisfied,Yes,Android,1
+R1171,West,45-54,Female,Basic,12,Very Satisfied,Yes,iOS,0
+R1172,West,35-44,Female,Enterprise,4,Satisfied,No,iOS,1
+R1173,West,55+,Male,Basic,7,Neutral,Yes,iOS,2
+R1174,South,45-54,Female,Basic,33,Unsatisfied,No,Desktop,0
+R1175,South,55+,Female,Enterprise,46,Satisfied,Yes,iOS,2
+R1176,West,55+,Female,Basic,71,Neutral,No,iOS,4
+R1177,Midwest,45-54,Female,Pro,42,Satisfied,Yes,iOS,3
+R1178,Midwest,25-34,Female,Basic,67,Unsatisfied,No,Web,0
+R1179,South,55+,Male,Basic,40,Neutral,No,Web,1
+R1180,West,55+,Female,Pro,44,Very Satisfied,Yes,iOS,0
+R1181,South,35-44,Male,Basic,26,Neutral,No,Android,3
+R1182,West,18-24,Male,Pro,14,Neutral,No,Android,2
+R1183,Northeast,45-54,Male,Pro,2,Satisfied,No,iOS,0
+R1184,West,25-34,Male,Enterprise,28,Unsatisfied,No,Android,1
+R1185,Midwest,35-44,Male,Basic,27,Satisfied,No,Desktop,0
+R1186,South,45-54,Female,Basic,24,Neutral,Yes,Android,0
+R1187,Midwest,18-24,Nonbinary,Enterprise,63,Satisfied,Yes,Web,2
+R1188,West,55+,Female,Enterprise,16,Very Satisfied,Yes,Desktop,2
+R1189,West,35-44,Female,Enterprise,64,Unsatisfied,Yes,Android,2
+R1190,West,45-54,Male,Basic,46,Satisfied,Yes,Android,0
+R1191,Northeast,35-44,Male,Pro,11,Unsatisfied,No,Android,2
+R1192,Northeast,55+,Female,Enterprise,44,Very Satisfied,Yes,iOS,0
+R1193,Northeast,55+,Female,Basic,17,Satisfied,Yes,Desktop,1
+R1194,South,35-44,Female,Pro,9,Satisfied,Yes,Web,0
+R1195,West,55+,Female,Basic,27,Unsatisfied,No,Desktop,3
+R1196,Midwest,18-24,Male,Basic,31,Neutral,Yes,Desktop,1
+R1197,South,25-34,Male,Basic,18,Unsatisfied,No,Android,1
+R1198,Northeast,45-54,Female,Basic,45,Neutral,No,Desktop,0
+R1199,Midwest,25-34,Female,Basic,56,Satisfied,Yes,Android,4
+R1200,South,45-54,Female,Basic,30,Unsatisfied,No,Web,0
+R1201,Northeast,55+,Male,Enterprise,68,Satisfied,Yes,Web,1
+R1202,Northeast,35-44,Male,Basic,50,Neutral,No,Android,1
+R1203,Northeast,18-24,Male,Basic,8,Satisfied,Yes,Android,1
+R1204,Northeast,55+,Female,Pro,71,Neutral,No,Desktop,4
+R1205,Midwest,18-24,Female,Basic,55,Neutral,No,iOS,1
+R1206,Midwest,25-34,Female,Basic,59,Satisfied,Yes,Android,2
+R1207,West,25-34,Male,Basic,63,Unsatisfied,No,Web,3
+R1208,South,18-24,Nonbinary,Basic,2,Unsatisfied,No,Web,0
+R1209,West,35-44,Female,Pro,1,Neutral,No,Android,0
+R1210,West,35-44,Female,Basic,44,Very Satisfied,Yes,Android,0
+R1211,South,18-24,Female,Pro,66,Satisfied,Yes,Web,0
+R1212,Midwest,25-34,Female,Basic,41,Satisfied,Yes,Web,1
+R1213,West,35-44,Female,Pro,17,Very Satisfied,Yes,Desktop,0
+R1214,Midwest,25-34,Female,Basic,22,Neutral,No,Desktop,0
+R1215,South,45-54,Female,Enterprise,27,Very Satisfied,Yes,Android,0
+R1216,Northeast,25-34,Female,Pro,18,Neutral,Yes,Android,0
+R1217,Northeast,55+,Male,Basic,44,Neutral,Yes,Web,0
+R1218,South,25-34,Female,Pro,15,Neutral,No,iOS,4
+R1219,West,25-34,Male,Basic,37,Very Satisfied,Yes,Web,0
+R1220,Midwest,55+,Female,Pro,14,Unsatisfied,Yes,iOS,0
+R1221,South,18-24,Female,Pro,28,Satisfied,Yes,Web,1
+R1222,Midwest,45-54,Male,Enterprise,26,Very Satisfied,Yes,Web,1
+R1223,South,55+,Nonbinary,Enterprise,40,Neutral,No,Android,0
+R1224,Northeast,18-24,Male,Pro,49,Very Satisfied,Yes,Web,1
+R1225,South,35-44,Female,Pro,53,Unsatisfied,No,Web,0
+R1226,Northeast,25-34,Nonbinary,Pro,14,Satisfied,No,Web,0
+R1227,Northeast,18-24,Male,Pro,18,Satisfied,No,Desktop,1
+R1228,South,18-24,Female,Enterprise,47,Unsatisfied,No,Web,2
+R1229,Northeast,55+,Male,Pro,66,Neutral,No,Web,1
+R1230,South,18-24,Male,Pro,17,Satisfied,No,Android,1
+R1231,South,45-54,Female,Basic,11,Very Unsatisfied,No,iOS,0
+R1232,West,25-34,Female,Pro,67,Very Satisfied,Yes,iOS,0
+R1233,South,18-24,Female,Pro,58,Very Satisfied,Yes,iOS,0
+R1234,Northeast,55+,Male,Basic,58,Unsatisfied,No,Android,0
+R1235,Northeast,35-44,Female,Basic,44,Neutral,Yes,Desktop,0
+R1236,South,35-44,Female,Basic,21,Very Unsatisfied,Yes,Web,0
+R1237,Midwest,25-34,Female,Pro,56,Satisfied,Yes,Web,1
+R1238,Midwest,18-24,Female,Pro,41,Very Satisfied,Yes,iOS,2
+R1239,Northeast,35-44,Male,Enterprise,65,Very Satisfied,Yes,Web,2
+R1240,West,25-34,Male,Enterprise,65,Very Satisfied,No,Android,0
+R1241,Northeast,18-24,Male,Basic,65,Neutral,No,Desktop,2
+R1242,Northeast,25-34,Female,Pro,6,Satisfied,No,iOS,0
+R1243,Midwest,25-34,Female,Basic,2,Satisfied,Yes,iOS,5
+R1244,West,25-34,Male,Enterprise,17,Satisfied,No,Desktop,1
+R1245,Northeast,25-34,Male,Pro,27,Satisfied,Yes,Web,1
+R1246,South,35-44,Male,Basic,16,Satisfied,Yes,Desktop,4
+R1247,Northeast,25-34,Male,Basic,56,Neutral,No,Android,5
+R1248,West,45-54,Female,Basic,2,Satisfied,Yes,Desktop,0
+R1249,Northeast,35-44,Female,Pro,22,Satisfied,Yes,Desktop,0
+R1250,Northeast,25-34,Male,Pro,52,Unsatisfied,No,Web,0
+R1251,West,18-24,Female,Enterprise,15,Very Satisfied,Yes,Android,1
+R1252,Northeast,18-24,Female,Basic,2,Neutral,Yes,Desktop,1
+R1253,Midwest,55+,Male,Pro,3,Satisfied,Yes,iOS,0
+R1254,West,55+,Female,Basic,46,Very Satisfied,Yes,iOS,1
+R1255,South,55+,Male,Enterprise,59,Satisfied,Yes,Web,0
+R1256,West,25-34,Female,Basic,36,Neutral,Yes,Web,1
+R1257,West,18-24,Male,Pro,26,Unsatisfied,Yes,Web,1
+R1258,Midwest,35-44,Male,Basic,69,Neutral,No,iOS,4
+R1259,West,25-34,Male,Basic,39,Very Satisfied,No,Desktop,2
+R1260,Midwest,18-24,Male,Pro,5,Neutral,Yes,Web,3
+R1261,West,18-24,Female,Basic,60,Satisfied,Yes,iOS,4
+R1262,South,45-54,Female,Basic,28,Neutral,Yes,iOS,3
+R1263,Northeast,45-54,Female,Basic,44,Very Satisfied,Yes,Web,1
+R1264,Midwest,55+,Female,Basic,54,Neutral,No,Web,3
+R1265,Midwest,35-44,Female,Basic,72,Unsatisfied,No,Desktop,0
+R1266,Northeast,35-44,Female,Pro,51,Unsatisfied,No,Android,2
+R1267,Northeast,55+,Male,Pro,49,Satisfied,Yes,Web,5
+R1268,Midwest,35-44,Male,Pro,71,Satisfied,Yes,iOS,0
+R1269,Midwest,55+,Female,Enterprise,34,Neutral,Yes,Desktop,0
+R1270,Midwest,35-44,Female,Basic,68,Very Unsatisfied,No,Web,1
+R1271,South,55+,Male,Enterprise,69,Satisfied,No,Desktop,1
+R1272,West,55+,Female,Pro,51,Neutral,Yes,Web,0
+R1273,Midwest,45-54,Male,Pro,34,Satisfied,No,iOS,1
+R1274,West,55+,Female,Pro,64,Neutral,No,Web,1
+R1275,West,45-54,Female,Pro,52,Satisfied,Yes,Web,2
+R1276,Midwest,45-54,Female,Basic,71,Very Unsatisfied,Yes,Web,0
+R1277,Midwest,18-24,Male,Pro,24,Very Unsatisfied,No,Android,2
+R1278,West,25-34,Female,Basic,12,Neutral,Yes,Desktop,0
+R1279,West,25-34,Female,Pro,16,Very Satisfied,No,Android,4
+R1280,West,25-34,Male,Pro,20,Neutral,Yes,iOS,1
+R1281,South,35-44,Female,Enterprise,28,Very Satisfied,Yes,Android,0
+R1282,South,35-44,Female,Enterprise,29,Neutral,No,Desktop,0
+R1283,Midwest,18-24,Female,Basic,45,Neutral,Yes,Web,0
+R1284,South,18-24,Female,Basic,54,Very Satisfied,Yes,Android,2
+R1285,Northeast,35-44,Male,Basic,42,Satisfied,Yes,Web,0
+R1286,Northeast,55+,Male,Basic,39,Very Unsatisfied,No,Desktop,1
+R1287,West,18-24,Female,Basic,15,Satisfied,Yes,Web,0
+R1288,Midwest,45-54,Female,Basic,42,Unsatisfied,Yes,Desktop,3
+R1289,South,55+,Female,Enterprise,33,Very Satisfied,Yes,Android,4
+R1290,West,45-54,Male,Pro,50,Neutral,Yes,Web,0
+R1291,Northeast,18-24,Female,Basic,10,Neutral,Yes,Android,4
+R1292,West,35-44,Male,Pro,30,Unsatisfied,Yes,Desktop,0
+R1293,South,25-34,Female,Enterprise,11,Satisfied,No,Web,0
+R1294,West,45-54,Male,Basic,22,Satisfied,Yes,Android,0
+R1295,Midwest,55+,Female,Pro,17,Satisfied,Yes,Desktop,0
+R1296,Northeast,55+,Male,Basic,43,Satisfied,Yes,iOS,3
+R1297,West,18-24,Female,Pro,67,Neutral,No,Web,3
+R1298,Northeast,18-24,Male,Pro,46,Very Satisfied,Yes,Desktop,2
+R1299,West,25-34,Male,Enterprise,45,Very Satisfied,No,Desktop,5
+R1300,Northeast,55+,Female,Basic,67,Unsatisfied,Yes,Web,5
+R1301,Midwest,45-54,Male,Basic,20,Neutral,Yes,iOS,0
+R1302,Midwest,25-34,Male,Enterprise,41,Satisfied,Yes,Desktop,1
+R1303,South,35-44,Male,Basic,16,Neutral,Yes,Web,4
+R1304,Midwest,45-54,Male,Pro,64,Unsatisfied,Yes,iOS,1
+R1305,Northeast,25-34,Female,Enterprise,59,Satisfied,No,iOS,0
+R1306,West,45-54,Male,Enterprise,71,Neutral,No,Web,4
+R1307,Northeast,18-24,Male,Enterprise,5,Neutral,No,Web,0
+R1308,Northeast,55+,Male,Enterprise,58,Satisfied,Yes,iOS,1
+R1309,Northeast,25-34,Female,Basic,62,Neutral,Yes,iOS,1
+R1310,Midwest,18-24,Male,Enterprise,49,Very Satisfied,Yes,Android,1
+R1311,West,35-44,Male,Basic,57,Unsatisfied,No,Android,3
+R1312,Midwest,45-54,Male,Basic,23,Very Satisfied,Yes,Android,0
+R1313,West,25-34,Male,Pro,37,Unsatisfied,Yes,Web,2
+R1314,Northeast,25-34,Male,Basic,71,Very Unsatisfied,No,iOS,0
+R1315,South,55+,Male,Basic,15,Neutral,No,Android,1
+R1316,Midwest,25-34,Nonbinary,Basic,43,Satisfied,No,iOS,0
+R1317,West,45-54,Female,Basic,17,Neutral,Yes,Web,2
+R1318,Northeast,18-24,Female,Basic,35,Very Satisfied,Yes,iOS,1
+R1319,Midwest,55+,Male,Enterprise,55,Satisfied,Yes,iOS,2
+R1320,Northeast,18-24,Male,Basic,46,Neutral,Yes,iOS,2
+R1321,West,18-24,Female,Basic,2,Neutral,No,Web,1
+R1322,Midwest,18-24,Male,Basic,44,Neutral,No,Web,4
+R1323,Midwest,25-34,Male,Pro,60,Neutral,No,iOS,2
+R1324,West,25-34,Male,Basic,22,Neutral,No,Android,0
+R1325,West,25-34,Female,Basic,39,Neutral,Yes,Android,4
+R1326,West,45-54,Female,Pro,25,Very Satisfied,No,Android,2
+R1327,West,25-34,Nonbinary,Enterprise,66,Satisfied,Yes,Android,0
+R1328,West,45-54,Male,Enterprise,28,Unsatisfied,Yes,Web,3
+R1329,Midwest,45-54,Female,Pro,6,Neutral,Yes,Web,2
+R1330,Northeast,18-24,Male,Pro,37,Unsatisfied,No,Desktop,0
+R1331,West,25-34,Female,Basic,59,Neutral,No,iOS,4
+R1332,West,18-24,Male,Basic,35,Neutral,Yes,iOS,2
+R1333,West,18-24,Male,Basic,63,Satisfied,No,Web,3
+R1334,Northeast,18-24,Female,Pro,44,Very Satisfied,Yes,Web,0
+R1335,Northeast,45-54,Male,Enterprise,63,Very Satisfied,Yes,Android,0
+R1336,West,18-24,Female,Basic,2,Neutral,No,Web,4
+R1337,West,55+,Male,Pro,48,Unsatisfied,No,Web,1
+R1338,South,25-34,Male,Enterprise,65,Very Satisfied,Yes,Desktop,1
+R1339,Northeast,25-34,Female,Enterprise,69,Satisfied,Yes,Desktop,1
+R1340,Northeast,18-24,Male,Pro,25,Neutral,No,iOS,0
+R1341,West,18-24,Female,Enterprise,16,Satisfied,Yes,iOS,0
+R1342,Northeast,55+,Male,Enterprise,59,Very Satisfied,Yes,Android,5
+R1343,West,55+,Male,Basic,28,Neutral,No,Web,3
+R1344,Midwest,25-34,Female,Pro,23,Satisfied,No,Web,0
+R1345,South,35-44,Male,Enterprise,32,Very Satisfied,Yes,Web,3
+R1346,South,35-44,Female,Enterprise,71,Satisfied,Yes,Android,3
+R1347,West,55+,Male,Basic,40,Very Satisfied,Yes,Web,0
+R1348,West,45-54,Male,Pro,29,Very Satisfied,Yes,Android,2
+R1349,West,35-44,Male,Basic,52,Neutral,Yes,iOS,4
+R1350,South,25-34,Male,Basic,51,Satisfied,No,iOS,1
+R1351,Midwest,25-34,Male,Basic,45,Unsatisfied,No,Android,0
+R1352,South,55+,Male,Enterprise,38,Very Satisfied,No,iOS,0
+R1353,Midwest,25-34,Female,Enterprise,70,Satisfied,Yes,Web,0
+R1354,South,35-44,Female,Basic,37,Satisfied,Yes,Web,1
+R1355,West,55+,Male,Pro,44,Satisfied,No,Android,0
+R1356,Northeast,25-34,Female,Enterprise,21,Satisfied,No,Desktop,5
+R1357,West,18-24,Female,Basic,33,Satisfied,Yes,iOS,0
+R1358,Northeast,25-34,Female,Pro,45,Satisfied,Yes,iOS,1
+R1359,South,35-44,Female,Basic,48,Unsatisfied,No,Desktop,2
+R1360,Northeast,45-54,Female,Pro,3,Satisfied,No,Web,3
+R1361,South,55+,Male,Enterprise,9,Very Satisfied,Yes,Android,3
+R1362,West,18-24,Female,Basic,50,Satisfied,Yes,Web,3
+R1363,Midwest,35-44,Male,Basic,15,Neutral,Yes,iOS,4
+R1364,Midwest,45-54,Female,Enterprise,63,Very Satisfied,No,Web,0
+R1365,South,25-34,Male,Basic,72,Unsatisfied,No,Web,4
+R1366,Midwest,45-54,Male,Basic,39,Satisfied,No,Android,0
+R1367,Midwest,18-24,Female,Basic,56,Unsatisfied,Yes,iOS,0
+R1368,South,55+,Female,Enterprise,18,Satisfied,No,Web,0
+R1369,Northeast,25-34,Male,Enterprise,11,Very Satisfied,Yes,Desktop,2
+R1370,Midwest,55+,Male,Basic,68,Satisfied,Yes,Web,1
+R1371,West,45-54,Male,Basic,8,Neutral,No,Desktop,1
+R1372,Northeast,55+,Male,Pro,12,Unsatisfied,Yes,Web,2
+R1373,Midwest,25-34,Male,Pro,8,Satisfied,Yes,iOS,0
+R1374,West,55+,Female,Basic,26,Very Unsatisfied,No,iOS,0
+R1375,Northeast,35-44,Female,Basic,19,Unsatisfied,No,iOS,0
+R1376,Midwest,18-24,Female,Basic,19,Neutral,Yes,Desktop,5
+R1377,Northeast,18-24,Male,Enterprise,31,Very Satisfied,Yes,Desktop,0
+R1378,Northeast,18-24,Nonbinary,Pro,31,Very Satisfied,Yes,Android,1
+R1379,South,25-34,Male,Basic,72,Unsatisfied,Yes,Web,1
+R1380,South,35-44,Female,Pro,1,Very Satisfied,Yes,Web,0
+R1381,South,35-44,Male,Pro,22,Neutral,No,Android,1
+R1382,South,45-54,Male,Basic,1,Unsatisfied,No,iOS,4
+R1383,Northeast,35-44,Female,Basic,57,Unsatisfied,Yes,Android,0
+R1384,West,55+,Male,Pro,21,Unsatisfied,Yes,Web,1
+R1385,Northeast,35-44,Female,Enterprise,8,Unsatisfied,No,iOS,1
+R1386,Midwest,35-44,Female,Pro,12,Very Unsatisfied,No,Web,5
+R1387,Northeast,18-24,Female,Basic,63,Neutral,Yes,Android,0
+R1388,West,18-24,Female,Pro,27,Satisfied,No,Web,5
+R1389,Midwest,35-44,Female,Pro,71,Satisfied,No,Desktop,3
+R1390,Northeast,45-54,Nonbinary,Basic,9,Unsatisfied,Yes,Desktop,4
+R1391,Midwest,45-54,Female,Pro,16,Unsatisfied,No,iOS,5
+R1392,West,45-54,Female,Enterprise,72,Satisfied,Yes,Android,2
+R1393,South,55+,Male,Pro,34,Very Satisfied,Yes,Web,1
+R1394,Midwest,18-24,Nonbinary,Basic,56,Satisfied,No,Android,0
+R1395,West,35-44,Male,Enterprise,60,Satisfied,No,Web,3
+R1396,Northeast,55+,Male,Pro,31,Neutral,No,Android,2
+R1397,Northeast,25-34,Male,Pro,54,Neutral,No,iOS,1
+R1398,Northeast,25-34,Female,Enterprise,31,Satisfied,Yes,Android,0
+R1399,Northeast,45-54,Male,Enterprise,41,Satisfied,Yes,Android,2
+R1400,Northeast,45-54,Male,Pro,43,Unsatisfied,No,Web,3
+R1401,South,25-34,Male,Basic,6,Unsatisfied,No,Android,3
+R1402,South,35-44,Female,Enterprise,21,Satisfied,Yes,Web,1
+R1403,South,25-34,Male,Pro,49,Satisfied,Yes,Desktop,0
+R1404,Northeast,55+,Male,Basic,30,Satisfied,Yes,Web,0
+R1405,Midwest,18-24,Male,Pro,45,Very Satisfied,No,Desktop,1
+R1406,South,35-44,Female,Basic,32,Unsatisfied,Yes,Web,2
+R1407,Midwest,25-34,Male,Basic,45,Unsatisfied,Yes,Desktop,0
+R1408,West,55+,Male,Basic,43,Neutral,No,Android,0
+R1409,West,35-44,Female,Pro,13,Satisfied,Yes,Web,0
+R1410,Midwest,25-34,Female,Basic,33,Unsatisfied,No,Desktop,1
+R1411,Northeast,45-54,Male,Basic,2,Satisfied,No,Android,5
+R1412,West,55+,Female,Pro,38,Satisfied,Yes,Android,0
+R1413,West,55+,Male,Enterprise,19,Very Satisfied,Yes,iOS,3
+R1414,Midwest,45-54,Male,Pro,68,Satisfied,No,Web,1
+R1415,Midwest,25-34,Female,Basic,17,Satisfied,No,Web,1
+R1416,West,18-24,Male,Basic,14,Very Satisfied,Yes,Android,2
+R1417,Northeast,25-34,Female,Basic,49,Very Satisfied,Yes,iOS,2
+R1418,Northeast,55+,Male,Enterprise,50,Satisfied,Yes,iOS,1
+R1419,West,35-44,Male,Pro,39,Satisfied,No,Android,2
+R1420,West,55+,Female,Basic,43,Unsatisfied,Yes,Desktop,0
+R1421,South,35-44,Female,Pro,27,Satisfied,Yes,Web,2
+R1422,South,45-54,Male,Basic,36,Very Satisfied,Yes,Android,0
+R1423,Midwest,55+,Female,Enterprise,31,Satisfied,No,Web,3
+R1424,West,35-44,Male,Enterprise,36,Satisfied,Yes,Web,5
+R1425,South,45-54,Male,Basic,47,Unsatisfied,No,iOS,2
+R1426,West,55+,Female,Enterprise,42,Very Satisfied,Yes,Android,1
+R1427,South,35-44,Male,Pro,41,Satisfied,No,Desktop,3
+R1428,Midwest,35-44,Female,Basic,16,Neutral,No,Web,4
+R1429,Northeast,45-54,Female,Basic,31,Unsatisfied,Yes,Android,3
+R1430,West,45-54,Male,Basic,48,Satisfied,Yes,Desktop,0
+R1431,West,35-44,Male,Basic,31,Unsatisfied,No,Web,0
+R1432,South,45-54,Male,Enterprise,7,Satisfied,No,iOS,2
+R1433,Northeast,35-44,Male,Enterprise,31,Satisfied,Yes,Desktop,2
+R1434,West,55+,Female,Basic,1,Neutral,Yes,Web,3
+R1435,West,45-54,Male,Basic,30,Very Satisfied,Yes,iOS,1
+R1436,West,18-24,Male,Enterprise,35,Neutral,No,Desktop,4
+R1437,Northeast,35-44,Male,Basic,72,Satisfied,Yes,iOS,0
+R1438,Northeast,25-34,Male,Enterprise,51,Very Satisfied,Yes,iOS,0
+R1439,Northeast,35-44,Female,Pro,50,Satisfied,Yes,Web,3
+R1440,Northeast,25-34,Nonbinary,Enterprise,39,Neutral,Yes,Desktop,0
+R1441,South,25-34,Female,Pro,35,Neutral,No,Web,1
+R1442,South,45-54,Nonbinary,Pro,58,Satisfied,No,Android,2
+R1443,Northeast,35-44,Male,Basic,58,Very Unsatisfied,No,Desktop,0
+R1444,West,35-44,Male,Basic,65,Satisfied,Yes,Web,2
+R1445,South,45-54,Female,Basic,2,Very Satisfied,Yes,Web,2
+R1446,South,45-54,Male,Basic,19,Unsatisfied,No,iOS,2
+R1447,Northeast,35-44,Female,Pro,58,Satisfied,Yes,Web,1
+R1448,South,25-34,Female,Basic,71,Neutral,Yes,Desktop,1
+R1449,Northeast,55+,Male,Basic,37,Very Satisfied,No,Web,2
+R1450,Northeast,18-24,Male,Pro,49,Neutral,No,Desktop,0
+R1451,West,25-34,Male,Pro,54,Satisfied,No,Android,0
+R1452,Midwest,18-24,Male,Enterprise,33,Neutral,No,Web,0
+R1453,Midwest,25-34,Female,Basic,37,Neutral,Yes,Web,4
+R1454,Northeast,25-34,Female,Basic,52,Satisfied,Yes,Web,1
+R1455,West,55+,Female,Enterprise,68,Satisfied,Yes,iOS,1
+R1456,Midwest,45-54,Male,Basic,7,Satisfied,Yes,Android,0
+R1457,South,45-54,Male,Basic,6,Satisfied,No,Web,3
+R1458,South,25-34,Male,Pro,56,Satisfied,No,iOS,2
+R1459,Northeast,18-24,Male,Pro,55,Very Satisfied,Yes,Android,0
+R1460,Midwest,45-54,Female,Basic,45,Very Satisfied,Yes,Web,0
+R1461,South,55+,Nonbinary,Enterprise,63,Satisfied,Yes,iOS,0
+R1462,West,55+,Male,Pro,50,Satisfied,No,Desktop,1
+R1463,West,18-24,Nonbinary,Enterprise,66,Satisfied,Yes,Web,2
+R1464,West,25-34,Female,Basic,4,Unsatisfied,Yes,Web,1
+R1465,South,18-24,Female,Basic,13,Very Satisfied,Yes,iOS,2
+R1466,Midwest,18-24,Female,Basic,64,Satisfied,No,Android,0
+R1467,Northeast,55+,Male,Pro,60,Very Satisfied,Yes,Desktop,0
+R1468,West,55+,Nonbinary,Pro,24,Satisfied,Yes,iOS,3
+R1469,Northeast,45-54,Female,Basic,64,Neutral,No,Android,0
+R1470,West,18-24,Male,Basic,12,Unsatisfied,No,iOS,3
+R1471,South,55+,Female,Pro,39,Satisfied,Yes,Android,1
+R1472,West,25-34,Female,Basic,10,Neutral,No,Desktop,0
+R1473,Northeast,35-44,Male,Pro,60,Satisfied,No,Desktop,0
+R1474,Midwest,35-44,Male,Basic,5,Neutral,No,Desktop,0
+R1475,Northeast,25-34,Female,Pro,47,Very Satisfied,Yes,Web,0
+R1476,West,18-24,Female,Enterprise,60,Very Satisfied,Yes,Android,0
+R1477,Midwest,18-24,Male,Enterprise,18,Satisfied,No,Web,0
+R1478,South,55+,Female,Basic,9,Very Satisfied,Yes,Web,4
+R1479,South,25-34,Female,Basic,67,Satisfied,Yes,Web,0
+R1480,Midwest,35-44,Male,Pro,15,Satisfied,Yes,Web,0
+R1481,South,25-34,Male,Basic,55,Very Satisfied,Yes,Android,1
+R1482,West,18-24,Female,Basic,33,Unsatisfied,Yes,iOS,1
+R1483,Midwest,35-44,Male,Pro,43,Neutral,No,iOS,3
+R1484,South,45-54,Male,Basic,38,Satisfied,Yes,Desktop,2
+R1485,Midwest,35-44,Male,Enterprise,13,Satisfied,No,Web,2
+R1486,Northeast,18-24,Nonbinary,Basic,37,Neutral,Yes,Android,2
+R1487,West,35-44,Male,Pro,27,Very Satisfied,Yes,Web,4
+R1488,South,45-54,Male,Pro,11,Satisfied,No,Web,3
+R1489,West,25-34,Female,Pro,2,Neutral,No,iOS,0
+R1490,South,45-54,Female,Basic,62,Satisfied,Yes,iOS,0
+R1491,West,25-34,Male,Basic,47,Very Satisfied,No,Android,3
+R1492,Midwest,45-54,Male,Pro,2,Satisfied,Yes,Web,0
+R1493,Midwest,25-34,Male,Pro,54,Unsatisfied,No,iOS,3
+R1494,South,45-54,Female,Basic,19,Unsatisfied,Yes,Desktop,0
+R1495,Northeast,35-44,Male,Basic,20,Very Satisfied,Yes,Android,0
+R1496,Northeast,55+,Male,Basic,39,Satisfied,Yes,Android,0
+R1497,West,35-44,Male,Pro,57,Unsatisfied,No,Web,1
+R1498,South,55+,Male,Pro,10,Satisfied,Yes,iOS,1
+R1499,West,35-44,Male,Basic,41,Neutral,Yes,Web,0
+R1500,West,25-34,Male,Basic,70,Satisfied,Yes,Android,0
+R1501,West,45-54,Male,Basic,44,Neutral,No,Web,1
+R1502,South,55+,Female,Basic,39,Unsatisfied,No,iOS,0
+R1503,South,45-54,Male,Basic,63,Very Unsatisfied,No,iOS,2
+R1504,Midwest,35-44,Female,Basic,3,Neutral,No,Web,1
+R1505,West,35-44,Male,Basic,49,Neutral,No,iOS,0
+R1506,Midwest,35-44,Female,Pro,47,Neutral,Yes,Web,0
+R1507,West,18-24,Male,Basic,1,Neutral,No,Web,0
+R1508,Midwest,55+,Female,Pro,50,Satisfied,Yes,Web,0
+R1509,Northeast,18-24,Female,Pro,70,Satisfied,Yes,iOS,1
+R1510,West,25-34,Male,Basic,22,Satisfied,Yes,Android,4
+R1511,South,45-54,Male,Basic,58,Very Unsatisfied,No,Desktop,0
+R1512,Midwest,55+,Male,Enterprise,53,Very Unsatisfied,No,Web,0
+R1513,Northeast,25-34,Male,Basic,27,Very Satisfied,Yes,Desktop,1
+R1514,South,45-54,Male,Basic,52,Neutral,Yes,iOS,2
+R1515,Northeast,18-24,Female,Basic,24,Very Unsatisfied,No,Android,0
+R1516,Midwest,35-44,Female,Enterprise,67,Satisfied,Yes,Web,0
+R1517,South,35-44,Male,Enterprise,13,Very Satisfied,Yes,Web,0
+R1518,West,18-24,Female,Basic,37,Very Satisfied,Yes,Web,2
+R1519,West,18-24,Male,Pro,16,Neutral,No,Desktop,1
+R1520,South,35-44,Male,Basic,11,Satisfied,Yes,Web,2
+R1521,Northeast,45-54,Female,Basic,28,Very Satisfied,Yes,Android,2
+R1522,Northeast,18-24,Female,Pro,57,Satisfied,Yes,iOS,3
+R1523,Midwest,55+,Male,Enterprise,68,Satisfied,Yes,iOS,4
+R1524,South,55+,Male,Pro,16,Satisfied,Yes,iOS,0
+R1525,Midwest,25-34,Male,Enterprise,10,Very Satisfied,No,Web,2
+R1526,Midwest,35-44,Female,Pro,9,Satisfied,Yes,Web,5
+R1527,Northeast,55+,Male,Pro,15,Satisfied,Yes,Web,0
+R1528,South,35-44,Male,Basic,5,Satisfied,Yes,iOS,4
+R1529,Northeast,55+,Female,Basic,43,Very Unsatisfied,No,Web,2
+R1530,West,45-54,Nonbinary,Enterprise,67,Very Satisfied,Yes,Android,0
+R1531,South,55+,Female,Basic,13,Unsatisfied,Yes,Web,0
+R1532,West,18-24,Male,Basic,21,Satisfied,No,Web,0
+R1533,West,55+,Male,Basic,35,Neutral,No,Web,4
+R1534,Northeast,45-54,Nonbinary,Basic,66,Satisfied,No,Desktop,2
+R1535,Midwest,35-44,Female,Pro,18,Unsatisfied,No,Web,0
+R1536,South,35-44,Male,Basic,11,Neutral,Yes,Web,0
+R1537,Midwest,45-54,Female,Basic,26,Very Unsatisfied,No,Android,3
+R1538,West,18-24,Male,Enterprise,66,Unsatisfied,No,Android,0
+R1539,West,18-24,Male,Enterprise,10,Unsatisfied,Yes,Desktop,1
+R1540,West,45-54,Male,Basic,20,Very Unsatisfied,No,Desktop,1
+R1541,South,45-54,Male,Basic,24,Neutral,No,iOS,1
+R1542,Midwest,45-54,Male,Basic,43,Neutral,No,Android,0
+R1543,West,35-44,Male,Enterprise,5,Very Satisfied,Yes,Desktop,0
+R1544,Midwest,55+,Female,Basic,63,Neutral,No,Desktop,0
+R1545,Northeast,18-24,Female,Basic,17,Neutral,Yes,Android,1
+R1546,West,18-24,Male,Enterprise,58,Satisfied,Yes,iOS,3
+R1547,West,55+,Female,Pro,61,Neutral,Yes,iOS,3
+R1548,Midwest,55+,Male,Basic,20,Neutral,No,iOS,0
+R1549,Northeast,55+,Female,Pro,28,Neutral,No,Web,0
+R1550,West,45-54,Female,Basic,52,Satisfied,Yes,iOS,1
+R1551,Northeast,18-24,Female,Pro,70,Satisfied,Yes,Desktop,3
+R1552,South,35-44,Female,Enterprise,61,Very Satisfied,No,iOS,0
+R1553,Midwest,18-24,Nonbinary,Basic,50,Neutral,Yes,iOS,3
+R1554,South,25-34,Male,Basic,38,Unsatisfied,Yes,Android,1
+R1555,West,45-54,Female,Basic,36,Satisfied,Yes,Android,2
+R1556,West,45-54,Female,Basic,18,Satisfied,Yes,Desktop,0
+R1557,Northeast,55+,Female,Pro,11,Satisfied,Yes,iOS,2
+R1558,Midwest,18-24,Male,Basic,39,Unsatisfied,No,Web,1
+R1559,Midwest,25-34,Male,Basic,46,Neutral,No,Web,1
+R1560,Northeast,18-24,Female,Enterprise,60,Satisfied,Yes,Web,0
+R1561,Northeast,55+,Female,Pro,52,Satisfied,Yes,iOS,0
+R1562,Midwest,55+,Male,Basic,55,Very Satisfied,Yes,iOS,0
+R1563,Midwest,45-54,Female,Pro,31,Satisfied,Yes,Desktop,0
+R1564,Midwest,35-44,Female,Basic,67,Neutral,No,Desktop,1
+R1565,West,55+,Male,Pro,53,Satisfied,No,Web,0
+R1566,West,25-34,Female,Enterprise,20,Very Satisfied,No,iOS,1
+R1567,Northeast,35-44,Male,Pro,14,Very Satisfied,Yes,iOS,0
+R1568,South,55+,Female,Enterprise,72,Neutral,No,iOS,2
+R1569,West,55+,Male,Basic,71,Very Satisfied,No,iOS,1
+R1570,Northeast,45-54,Male,Basic,50,Unsatisfied,No,Web,2
+R1571,West,25-34,Male,Enterprise,71,Neutral,No,Web,4
+R1572,Midwest,45-54,Female,Basic,22,Unsatisfied,No,Web,2
+R1573,Midwest,18-24,Female,Enterprise,26,Very Satisfied,Yes,Desktop,0
+R1574,Midwest,25-34,Male,Pro,57,Very Satisfied,Yes,iOS,1
+R1575,Midwest,18-24,Male,Enterprise,68,Very Satisfied,Yes,iOS,1
+R1576,Midwest,45-54,Female,Enterprise,5,Satisfied,Yes,Android,0
+R1577,South,18-24,Male,Basic,64,Unsatisfied,Yes,Web,2
+R1578,West,35-44,Female,Basic,56,Satisfied,Yes,Web,0
+R1579,Midwest,25-34,Female,Pro,44,Satisfied,No,Desktop,1
+R1580,West,35-44,Male,Pro,14,Unsatisfied,No,iOS,3
+R1581,Northeast,55+,Female,Enterprise,36,Satisfied,No,Web,3
+R1582,South,18-24,Male,Enterprise,16,Satisfied,Yes,Web,4
+R1583,Northeast,18-24,Female,Basic,44,Neutral,No,iOS,0
+R1584,West,55+,Male,Enterprise,18,Satisfied,Yes,iOS,1
+R1585,Northeast,35-44,Male,Basic,31,Very Unsatisfied,No,Web,2
+R1586,West,45-54,Female,Basic,67,Satisfied,Yes,Web,0
+R1587,Northeast,45-54,Female,Basic,50,Neutral,Yes,Web,1
+R1588,West,35-44,Male,Enterprise,35,Very Satisfied,Yes,iOS,3
+R1589,Midwest,55+,Female,Basic,71,Neutral,Yes,iOS,0
+R1590,Midwest,18-24,Female,Pro,61,Neutral,No,Desktop,0
+R1591,South,18-24,Female,Basic,31,Satisfied,Yes,Desktop,3
+R1592,Northeast,45-54,Female,Basic,39,Very Unsatisfied,No,Desktop,5
+R1593,Northeast,35-44,Female,Basic,39,Very Satisfied,Yes,Web,2
+R1594,Northeast,55+,Nonbinary,Basic,5,Very Satisfied,Yes,iOS,1
+R1595,West,45-54,Male,Pro,48,Very Satisfied,Yes,Web,0
+R1596,Midwest,25-34,Male,Pro,52,Unsatisfied,Yes,Desktop,3
+R1597,Midwest,25-34,Male,Basic,64,Unsatisfied,No,Android,0
+R1598,South,18-24,Female,Pro,37,Very Unsatisfied,No,Android,1
+R1599,South,35-44,Male,Enterprise,30,Satisfied,No,Web,3
+R1600,West,18-24,Nonbinary,Basic,12,Neutral,No,Desktop,1

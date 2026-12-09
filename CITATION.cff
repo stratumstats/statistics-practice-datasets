@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "These datasets are public domain (CC0). If you want to cite them, use this."
+title: "Stratum sample datasets for statistics practice"
+type: dataset
+authors:
+  - name: "Stratum"
+    website: "https://stratumstats.com"
+url: "https://stratumstats.com/datasets/"
+license: CC0-1.0
+date-released: "2026-12-09"
+keywords: [statistics education, sample data, synthetic data, csv, regression, anova, control charts, data visualization]
