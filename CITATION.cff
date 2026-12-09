@@ -6,6 +6,7 @@ authors:
   - name: "Stratum"
     website: "https://stratumstats.com"
 url: "https://stratumstats.com/datasets/"
+doi: 10.5281/zenodo.25021106
 license: CC0-1.0
 date-released: "2026-12-09"
 keywords: [statistics education, sample data, synthetic data, csv, regression, anova, control charts, data visualization]
