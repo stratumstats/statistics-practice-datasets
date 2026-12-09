@@ -159,6 +159,10 @@ Eight sales regions, each with a 2024 and a 2025 satisfaction score — a wide, 
 
 **Things to try**
 
+- **Draw a dumbbell.** Use `Region` as the row label and `Satisfaction_2024` + `Satisfaction_2025` as the two endpoints. The length and direction of each connector is the year-over-year change. - [Comparison charts lesson](https://stratumstats.com/tutorial/10-pie-bar-mosaic/)
+- **Rank with a dot plot.** Plot `Satisfaction_2025` by `Region` as a dot plot to rank the regions with far less ink than a bar chart.
+- **Spot the reversals.** Most regions rose from 2024 to 2025, but a couple slipped. Which connectors point the "wrong" way?
+- **Weight by confidence.** `Responses` tells you how much data backs each score.
 
 ## Process measurements dataset
 
