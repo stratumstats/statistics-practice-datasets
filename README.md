@@ -178,8 +178,8 @@ A time-ordered manufacturing log with deliberate drift and defect counts — the
 | `Tool` | Categorical | Processing tool (Tool-A/Tool-B…). |
 | `Recipe` | Categorical | Process recipe (Fast/Standard/Fine). |
 | `Shift` | Categorical | Day/Swing/Night. |
-| `Thickness_nm` | Numeric | Film thickness in nanometers (the key measured variable, drifts over time). |
-| `Conductivity` | Numeric | Measured conductivity. |
+| `Thickness_nm` | Numeric | Film thickness in nanometers. Differs by tool and recipe. |
+| `Conductivity` | Numeric | Measured conductivity. Drifts upward over the run, with a step shift late on. |
 | `Resistivity` | Numeric | Measured resistivity. |
 | `UnitsInspected` | Integer | Units inspected in the sample. |
 | `Fails` | Integer | Number failing inspection. |
@@ -188,8 +188,9 @@ A time-ordered manufacturing log with deliberate drift and defect counts — the
 
 **Things to try**
 
-- **Catch the drift.** Plot `Thickness_nm` on an I-MR or X-bar control chart, with automatic Nelson-rule flags. - [Shewhart control charts lesson](https://stratumstats.com/tutorial/19-control-charts-shewhart/)
-- **Chart the fail rate.** Put `Fails` over `UnitsInspected` on a p-chart. - [Attribute control charts lesson](https://stratumstats.com/tutorial/20-control-charts-attributes/)
+- **Catch the drift.** Plot `Conductivity` on an I-MR or X-bar control chart, with automatic Nelson-rule flags. - [Shewhart control charts lesson](https://stratumstats.com/tutorial/19-control-charts-shewhart/)
+- **Compare recipes.** Run a one-way ANOVA of `Thickness_nm` by `Recipe`, then add `Tool` as a second factor. - [ANOVA lesson](https://stratumstats.com/tutorial/15-anova/)
+- - **Chart the fail rate.** Put `Fails` over `UnitsInspected` on a p-chart. - [Attribute control charts lesson](https://stratumstats.com/tutorial/20-control-charts-attributes/)
 - **Check for normality.** See whether `Thickness_nm` is normal with a Q-Q plot. - [Q-Q plots lesson](https://stratumstats.com/tutorial/08-qq-plots-normality/) · [Normal distribution](https://stratumstats.com/glossary/normal-distribution/)
 - **Rank the defect causes.** A Pareto chart sorts the biggest contributors first. - [Dot-strip & Pareto lesson](https://stratumstats.com/tutorial/09-dotstrip-pareto/) · relate spread to [standard deviation](https://stratumstats.com/glossary/standard-deviation/)
 
